@@ -1,0 +1,71 @@
+{
+  "scanned_at": "2026-12-03T08:41:50.176892Z",
+  "total_new": 1,
+  "total_seen": 3082,
+  "by_competitor": [
+    {
+      "name": "youcan",
+      "sitemap": "https://youcan.shop/sitemap.xml",
+      "count": 615,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "shopify",
+      "sitemap": "https://www.shopify.com/sitemap.xml",
+      "count": 528,
+      "new": [],
+      "removed": [
+        "https://www.shopify.com/legal/terms-gift-cards",
+        "https://www.shopify.com/plus",
+        "https://www.shopify.com/plus/integrate",
+        "https://www.shopify.com/plus/manage",
+        "https://www.shopify.com/plus/migration",
+        "https://www.shopify.com/plus/platform",
+        "https://www.shopify.com/plus/pricing",
+        "https://www.shopify.com/plus/sell",
+        "https://www.shopify.com/plus/solutions/b2b-ecommerce",
+        "https://www.shopify.com/plus/solutions/ecommerce-automation",
+        "https://www.shopify.com/plus/solutions/ecommerce-campaigns-flash-sale-automation",
+        "https://www.shopify.com/plus/solutions/headless-commerce",
+        "https://www.shopify.com/plus/solutions/international-ecommerce",
+        "https://www.shopify.com/plus/solutions/omnichannel-commerce",
+        "https://www.shopify.com/plus/solutions/online-store",
+        "https://www.shopify.com/plus/solutions/payments",
+        "https://www.shopify.com/plus/solutions/retail-and-point-of-sale",
+        "https://www.shopify.com/plus/solutions/shipping",
+        "https://www.shopify.com/plus/upgrade"
+      ]
+    },
+    {
+      "name": "accredible",
+      "sitemap": "https://www.accredible.com/sitemap.xml",
+      "count": 634,
+      "new": [
+        "https://www.accredible.com/careers/devops-engineer"
+      ],
+      "removed": []
+    },
+    {
+      "name": "credly",
+      "sitemap": "https://info.credly.com/sitemap.xml",
+      "count": 90,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "daily",
+      "sitemap": "https://www.daily.co/sitemap.xml",
+      "count": 1215,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "agora",
+      "sitemap": "https://www.agora.io/en/sitemap.xml",
+      "count": 0,
+      "new": [],
+      "removed": []
+    }
+  ]
+}
