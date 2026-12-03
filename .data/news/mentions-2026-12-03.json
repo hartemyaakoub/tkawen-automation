@@ -1,0 +1,993 @@
+{
+  "scanned_at": "2026-12-03T16:59:26.720656Z",
+  "summary": {
+    "total": 104,
+    "new_today": 16,
+    "brands": [
+      "Mystoq",
+      "TKAWEN",
+      "Algeria Certify",
+      "LIQAA",
+      "PharmaPro Algeria",
+      "Hartem Yaakoub"
+    ],
+    "lang_country_pairs": [
+      [
+        "en",
+        "US"
+      ],
+      [
+        "ar",
+        "DZ"
+      ],
+      [
+        "fr",
+        "FR"
+      ]
+    ]
+  },
+  "results": [
+    {
+      "title": "Des formations en ligne gratuites grâce à la plateforme “ANETI Tkawen” - Tekiano",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLVpZRXJPT09fZ3A0R1gyYmZfUlAtZUgtM2hOVDBINGlteWVSenNsTlhOWnZ4OWZhTGFJZTgtcEJ1OTlmNVVnR1BpbFg1NC11NzFkakoyV3BRYkRlb0J6VldSZ3IyRWxGMXN2Uk5rbWwxTE1VWk01TnAySlRWVUhNQ3F3NHFOVEdxR2xvRm9vcFdnenlQRFFJcEluNU1ITjFhYUV6SUlVNNIBrwFBVV95cUxQdHpmalFCQkVuX0VmNVVZNi1aS0FqNTRQNGJKS1JFdFFjM1NSTGhHMWphYWNCU3Jsd09IbWJNOHJseDI4eUZCUzl1Q2QzZ0o4TmNUcDliX20tY2NzNVBIeS16cktvRkl1djFwSmktbGotVFU3MWFXM0VaN0V5NHdPbDVhd1pTSmxzbmNfeXFUSkRLVzVNRnc3M3hCbXNvOENQeXFLd1pfQlMzaEM1dm1z?oc=5",
+      "published": "Tue, 14 Apr 2020 07:00:00 GMT",
+      "source": "Tekiano",
+      "query": "TKAWEN",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Convention entre l’ANETI et IBM pour la formation en ligne des demandeurs d’emploi - Webmanagercenter",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR09WdEx6c1g0YURWSWg5NC1vZXM3MjJxaGhJVEpXNWF6N2NkTWQyVWR4M1JkLVd2TVlfakFNaEtZbEp1TzRUcXBJUnR6TlhtX2N6dW1pd2FzZEhRS3VDRl8xWjZkYUFnRDU3cDlFXzFrRWZtU0Y2aFFxdjJPWGh6MkhkdE11aTgxTXh1WktLYWZla2szREJjQ00xQ2pESUtTemI2ZkpuZ1NfUUhCb1hYYnN6SEI4eDJwU1plVUhrOGdFdWY0NnM3dnFNMmpnRkRLNUItM1pVZWF4Y1l2UWpIdw?oc=5",
+      "published": "Tue, 26 May 2020 07:00:00 GMT",
+      "source": "Webmanagercenter",
+      "query": "TKAWEN",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Algeria Restructures Public Agencies to Strengthen Digital Capabilities - We are Tech",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUtMWE43T1RjUWtGYlVJMi10SHVXc1BCMXpHdENlNUd4a29pRkF2VkhrS2xXN3Z6dnZZSGUxLUl6MDh4WUg5QlRRVThyOXlHVFNkcTNlaWZReE9Qc18tcWhtUEt3ZGhBc29MMHU3a0dXdlAwTWc4VDMxcHZNa2djU3oxVHljMHRpejhaNGdQYmd2enFfejBqLXB4UmpjeDZRN01kS0xjeXFWMUZuRUFQRzUwNnFsSk1vb0xRRWpn?oc=5",
+      "published": "Tue, 01 Dec 2026 14:59:28 GMT",
+      "source": "We are Tech",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "UNESCO: Morocco counters Algeria’s bid to register zellige with legal and historical documents - Yabiladi.com",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQzRoM3lOazJ4UWdrdXo4WXlkUmNOY1g1NmFiSjFQYUVuak5fZzRqTGlMclUwQXpoX3F4cE5reDdKcFpaelFScW1kZ01mQkx6Ym1GbFZvYUVtcGVzdTZZWUQ3MzVUZjh5ZURwX1h0MGlLakdfSUNpYktySGp6dk5uNnc2YWhxZENaQVRzQzBNaWVOcWNVc1Y1ajFiUQ?oc=5",
+      "published": "Mon, 30 Nov 2026 18:00:00 GMT",
+      "source": "Yabiladi.com",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "CAAT and Tala Assurances obtain ISO 9001:2015 certification - Atlas Magazine",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWFYaGRIUVRSNV8yNTJFMHNVY3V0MUo3b2FkM2VxYjRLem5GZFBGUnliSTVsOXRJN0otMnZ0WVlrd2haZFlJYko3YnY4R1AtYUdBdUtFTUFWSkJoLTBBTGNZMGNaa2FtUl9vQzBEa0hON3ZINnZ4dFVjQlRNcTN5QjczQmFiN3BfdUYtUWRCRDdwUmY0XzNPOE13UQ?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "Atlas Magazine",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria’s financial reforms are showing progress. Washington should take note. - Atlantic Council",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYnVPRXkya1lPbVBRZ1JSRGstVEs4b0s0UzhDS2VhY3ZTcnRidkRfaGRoRUlTbm56bTNxMzlQaHJGMWJqTmNrNzhqRTVRS25vUE1LNlItVnZWX1VZSkhoVUVaX05PM3Q3eC1VMnVmZEtkLVFNVWVKVTlsVHNLbXhFNVhNRWQ2dUtTRUdMOFJWUzluUUlGSWtHTnNSSml3Nk5ZeU5GQXBLTjVSUGNOaV9IVVhTR25XdU9TblBSTm5FajJkMEE?oc=5",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "Atlantic Council",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Cessna SkyCourier enters African market with two medevac aircraft delivered to Algeria - Air Data News",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTlgxd2NGNFRJN1cyS2JXVU5fdV9HQnI4S3RoM0dic0lVYmxvdU5nNjhHSENBdXU5NkRWemJsd1g3bERadGUxVXd3NThKLXJkSzJGZ2pqSmVCNk01MUlHeVN5eUJVU292dGxtdzF3Q00xeUJDcTFQSXdwNnpoeFdhdm5tNGVHN092U294N2lPWXRjdXdQQXRtTG5idjFIcXlFT1JHa0xkdUltaTF6bXl3RGpFOG5kZVU?oc=5",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "source": "Air Data News",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Morocco seeks WIPO support over Algeria’s UNESCO bid to register Zellij craft - HESPRESS English - Morocco News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkwtaW42dW5JX0RRV0hxZkJFM0JCQnBDTGJEYXpfcG9QQmExNW1XMnlzNUF2clEtaWJoNjZPZHJmV0hXeU1lSElaeGxEYTdGQ3N1UXdvaGczTVpjclRWSW5heEpWeWhRTGJuU1djRFpVbWJ4S1ZFZHNsWTBKYnFxemtDUGlmaW1WaVRxUEp5cUtWaVJVSWxUai13NVJFZk5sY3FsOXFTNE91QWJtRUlnbnN3?oc=5",
+      "published": "Sun, 29 Nov 2026 14:19:45 GMT",
+      "source": "HESPRESS English - Morocco News",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Beta Drugs Limited secures COFEPRIS certification for select oncology products, strengthens its position in .. - ET HealthWorld",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONnZSeVBMclBieEpZR1dHV1pqeGZvaG04OEwzUF9TQ3A3YUtnc1Q4ZnVJRlFyVFQxQ0N1VkctUHVnNjNCT2l5cE9iNjl3czJaeHVIQ1VxYW9SNW9MMDRfUVNuMFZONG5XZnhCeTRVcGFXbWJHaFdaNVBhaTRNY0hNRklJRGhERnEwN01fNDd3SmZVZjJIdGJrVzBNSkJsaUx3SENRSFltNjM2OG9YS04zd0Vya2hJcGFscExYZmpVTWItbFVoZWJvV3RnU3FmT1lZY0VhVHZoSkdUam0zeExUV1ZrbG5GZDdNU0tCeVBoVzhCWndFMktmWngtaW5GNTh4NFJmRNIBigJBVV95cUxNcGlRVlBWYnQtTTV6QWpycnQxcWdfbkpMYVhlN01kSHRWT3JzYzVTN3NGZnZ5VXFyZ01qTVp4RGs5czJWNnB2LU5LSnRtMVlLWDh3ZVpXS1RoZWRHV0JQdmtqZThaS1NzTHBNckR6SHFMa2huZmdRblFCVnFUV0FsSG12NHctd1JpSUl6SVNUbi1ELUxJb0JIWHlCdmdPZ2VKTFFWZnhISVJuaF9ZYW1hR20yZzRCWWtoajl0bk1HcXBuTDhiMWZmUUhsMHlIdXctTlpJa05LN1FHNS1GNFJQY2E4TWlzMzFiektrZUNQWE83VEVLZERFdVpPcVBxbXB1Nk94djNtTlJvdw?oc=5",
+      "published": "Thu, 26 Nov 2026 10:03:23 GMT",
+      "source": "ET HealthWorld",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Oran National Polytechnic Obtains the ISO International Standards Compliance Certification - الإذاعة الجزائرية |",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16SFFXem1iV0VrZHV3eF96WUFiUmhWVnBxS2RfOWZUeGktdXdLZXNyNmUwUmhPRnE1MTdjazBsY0pxN0tRb0laNG1ZUzdUc3dlVi1nVHFn?oc=5",
+      "published": "Fri, 27 Nov 2026 16:53:00 GMT",
+      "source": "الإذاعة الجزائرية |",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Debate grows over EU methane rules ahead of 2027 deadline - World Oil",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOGNFSkpjclE2STBYcnA2cDFYdEVCMTJ0V216U3d2Um9Lbkx5SlE1Zy1YS3IxY1ZXeU5TTVFfUEctdWVyRHpRMlFIYzEwUlAxSlJVRk9Ta1drZTFzNjlqdU9RNjROTm5sRmVnVUxqd0Rhc0RZaUl1X09VemlabWlzakdBQ0FsUlhubGJ2V3dOQWh6RVRZblVMM0ZB?oc=5",
+      "published": "Thu, 25 Jun 2026 07:00:00 GMT",
+      "source": "World Oil",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "From colonial symbol to sanctuary: Paris's Grand Mosque turns 100 - France 24",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVl94cWZwaXZiZU92VXZfdjRzejA4clYzMDBfeGl5aFg3cUdDaU9UX25nV1ZLemtOZHA5RG1wVkxVMzc1M0JYaWNfVENEV1FmeVpwWHJpSGpobjJQbTJtamZqTmpFRW9KX0wxRUc3QzItNG1PcVpqRkV2X2p1NnY2cmxEanhUTkJtNURXeUl5bE83NklmRFlxdjRxdmoyN2JLOEk4SC1R?oc=5",
+      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
+      "source": "France 24",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria and Argentina certified malaria-free by WHO - WHO | Regional Office for Africa",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU1VrcjZpWnBMeFJlMlA1VHZVbWRPa2Z3cFU3cnhLODNtTGRieUZYSjNVUUZYUThMZHE5NlZHOU5ZdG5SSEtnNFM1OHhTM29JWWlwN1FoS0VmVGNJYjZJMUJnZy1xWmFGQk94aV9GR29sN2FBaV83S1dkTVBPTmcyQjItYlg?oc=5",
+      "published": "Sat, 04 May 2019 07:00:00 GMT",
+      "source": "WHO | Regional Office for Africa",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria's First National Data Center obtains Tier III Design certification - وكالة الأنباء الجزائرية",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaHpqSjg3R1J3OXFVRnNGeVN2NWNoMm9faGhRSGNqQTdCWktQZllYXzFZdDBjU3NrMVgzUTZITnotQjhaRmJGOXVWcFdOU3VDaGlkcXZlV0hJU2wwSHJtMjBrRERaaVVqRF9RVi1tOXJmdkZqbVZzZG5Yd3lneHRtQngyc3JzSGg2RW5KSHZhTHZ0VklaaVdrNjFlU3pwZmhvaDlHSFFCcFV1YkRBczN6alZvRWtsaTBUd0V5U3NpdHd4RXlwLWQzR2RnaS1EOTA?oc=5",
+      "published": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "وكالة الأنباء الجزائرية",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "A Revolutionary Spirit Unites Algeria and Kansas at the World Cup - New Lines Magazine",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ09vYmJlUGhxQnNJamFpQ1UwY1ZQTWRPS3k1ZWI4VU1UcUctdzJVTlk5QUV5S1ByMmhkWHA4Zk1EM3l3NkdWV0VzRmh5cWFuNnlYSnd1SG9TOFhFRlRHMzdWWThvS0hzUlZ6VmFfaUV0N05PbXJpb2xySmx0dzhvengtcTVLdEtWZzBJajFTM1dTbmFSc0JNamdwc1hhNk5XaGJEZ1hKYw?oc=5",
+      "published": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "source": "New Lines Magazine",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria’s Presidential Election: The Enduring Stagnation - Moshe Dayan Center",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQXhza1ZnTUwza1FMUFdKLTJBSVhlS1hXcUZ6bHEteXJlQlp3enpLTW1QUlpwNEpKT1lKOS1aejVWSDNzR3BOa1lpYmxJOTE1MFNjNF9zU1BzSGdPMXhhaWxUVUMtUEV0c08zLVBGWlRESzVFdVpuWnN4c3lvZWQ5c19n?oc=5",
+      "published": "Tue, 24 Dec 2024 08:00:00 GMT",
+      "source": "Moshe Dayan Center",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Lloyd’s Register to Certify Chinese-Built Corvette for Algeria and LPD for Thailand - Naval News",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWmdvWFlvODlTMHRQNEM1X0ZLb3lRb1NmRmk3S2RsdjRPM0Z0YkQtWlJMbl9IRTR0Wk54NzQxSWo4T3R6Y0ZGcmZLMG9mSFQ2MHFrX2w5OFAzdkJTZTFhWDdQWGdPV28wc2RHODVSYVU1TlU1aGJZdldfSGN4bHI4eXlfSklMdlFKemg3anVGV09STE4xOUpVOXczUG5iS2x0MFdCX1llTnN1UFNZaDNZandIaFp3T3NjWWVTV2hqQUJaUUl6elVz?oc=5",
+      "published": "Thu, 25 Jun 2020 07:00:00 GMT",
+      "source": "Naval News",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Romania to Export Over 1M Sheep to Algeria in 2027 - The Romania Journal",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeURiM1pHNGFsWl9uN1N3c05GcndYM1pQQ2pfLXFsX1B3a25CeHE1ZVdDcUhoMkhDelRpeGhGRTVDQ2lQdjJZSXRpcWN0MlhKQVVTUl9QZ1dITnRiNmo5RGJNVTlLVElpV3RpN2hqN0swdDhTNk1FWkpsamVEVml6cDRSQXhCVEhLb1FKX0xSNTBzS0lh0gGaAUFVX3lxTE1xMFFWUDdadkRjWVY1UEU0WmdKLUNHTUdyQkw5N0JRU3VhdUJJNzBMWl9UdmJiMGRzV0JyU0ktYkRGTktOdVpYTmJtZTYtX3Ewa2tuM0tnSElwNmkxWmNUTE9rQ25JbnFxOGFJOXRxRjBpZzVPNURVbmhwbW5xVDVkWjZQOF9oUGE2d1VfdXVUcEs2S2d1NXhYLXc?oc=5",
+      "published": "Thu, 02 Apr 2026 07:00:00 GMT",
+      "source": "The Romania Journal",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria's Imane Khelif wins gold. Will this worldwide controversy spark constructive change? - 3 Wire Sports",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWllOWHRqb1JSNGdZQXZHV1dNeUdmZnphQWliUUxUMTZvY3NnYXppOWFSaWcyRjcxU0t3YmJnYTJPMm5iM3g0VTctVWYtZE5pSHh2MzVyVDExUGtuWUwxZmhkcHRnaDhLeWM4UzRGYkYzb21ZSWhHbl90MHZZSkVabTN5RF9CUlFpVmd5X2NRNUpVSDQ5X3ptOGhoRjBhSFVpem1id1FjT1hDdzFrQzFiLUdHVU5uWU5RSkJjcVQ4LXBqbGVoYUM0UUtZbDA1d01B?oc=5",
+      "published": "Fri, 09 Aug 2024 07:00:00 GMT",
+      "source": "3 Wire Sports",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "CAAT, Tala Assurances earn ISO 9001:2015 certification - وكالة الأنباء الجزائرية",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTWFhY05id3JRSGh0YXFTVHNZVENhRnlLMlZRbDRLdFh2Yy1ZWG50RDJYSE1zRFhKbFFTRzBsT3JwcndNcEQ2aWVUZEE0bEczX0R6Qm4zaVlQV0FYNm9aaXl4MTJobWxEMjBLdHZUYVZaSGpxSHBzblZxVUI1ZUdmdF9TSGFNMU9vNncyamhmRlkzeHdzLUFPS1dDOUFzaWlUYTdUQTNXcWdlUWJU?oc=5",
+      "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "source": "وكالة الأنباء الجزائرية",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "WHO certifies Cabo Verde as malaria-free, marking a historic milestone in the fight against malaria - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQTNtVUM0RGVVRHVjbEJSSTJuaDMzNXg2YUZRQlgxdzNYdmFFN3VJYzZ5MTBPblVRZHdITkI1cHdKbnh0WXF0Nl9halNGVmdiY2l0SGVzdWx5WERmQkkyalZBZUJTLTl5djJoUGpSemVyU3pTVnBCZlNJMml2dDZBMU1xRzEweDNsS29QeFJOM2lXbndaT3FzbkptdURTM2kxQWJfcmFGbTV6WEhEbjU3aEpFUDZIMjFMR2hxZ3hPR1RIbHNZVnpZU083WGsxbUtWdnFyQUhZaw?oc=5",
+      "published": "Fri, 12 Jan 2024 08:00:00 GMT",
+      "source": "World Health Organization (WHO)",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "GCAA joins elite group issuing aircraft modification STCs - Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXFFaDBUbjRpTGZoQVo4R0s3ZV9BN2dpSE5qRl9ZSFQ0YXI3WkNndmx4cExwZ1Q4aFRtSGppT3ppUlhBRTV1XzNoSTQzdWFFNTVFSzZvOW1JSm1lRUFENjQ0dzV2M1pYdVQ3cUxJU0c1THZiR2d0dWpxaXZwalRSV3M2ZkNsejVVUEJOd0lTRzNvRmtNQUQtOW9QbEw2VVpoaV9SdnZFMGd5R3Zy0gG_AUFVX3lxTE9BNlAxZHRSQmZxbk0wa3hKQkpTN0U0LU9tQmQ2bTNwRE5ybFM4U1VMZE1CdnNicnd3bnZ5b0hYNFlQZ3VBRmF2dmVrYW9RTHREQnE4R1gycFBGTVVlMWdJdlZUV2VISGdKRW1rME9vMDZvQkkxZzIwTGZ6bTl2UThGQUZvNGFhODNvV2hYMkFuVDZNc0VxRkxlOW43dDRabnltNVdIUkpJV3FyZXpLYlRiSG43QzczczRfLU4xRzVr?oc=5",
+      "published": "Fri, 01 May 2026 07:00:00 GMT",
+      "source": "Gulf News",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Hidden Risks in Cellular Certification and TAC Registration - Global Validity",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU01iYjJRa2NnMXdabVRYTkhvYlBvdFNkYnFHTWtCTUhIMDhDbFRoSjVfMlJLNldQVFViZ0Z3dDEzYlVRY0NuWVZ1V1Rja09RRmpLWUkyWUlFQ24tM0FrSTREMHpVRXNDZ3FTTndNM2RKdUhlUHZ0VXRNand4aEVzTHpvc2pqTGdKb1RZVG96ZDY?oc=5",
+      "published": "Mon, 29 Sep 2025 07:00:00 GMT",
+      "source": "Global Validity",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria Expands Online Public Services, Bringing Civil Records, Criminal Records and Tax Documents Together - دزاير تيوب",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX21PZThaeHU3bTZiU1Rod3R6YVFhLVRJZUdSYW5rUFdxLXYweHVUUVp6WEtuRDFXMXNsVGoyWXFCT3EwOER5OHFodDRzQkR1VmZsem1BYXFZM01ydS1KbV9yS1BWN1IxSWNiblIzWXNhLVpZeDJ4QWk1RTFRaWhaV042U1hVMVpfWGczMzJBNDVkUWxXYm1iVWZvU185NWlmSWlQLWlkNUNEWUc3bHZremJFNEFlUHpzNDMwRjI2cDJTdzBUQUxMeUZyLTRqRnBG?oc=5",
+      "published": "Sun, 18 Oct 2026 07:00:00 GMT",
+      "source": "دزاير تيوب",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "Algeria-Morocco Business Dialogue: The Healthcare Industry - Stimson Center",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlRGbUZfeDZaWjNzXzFFYmRYblBXM0lvZ2NiUkthaF9FbWpyQTNJSDhpTHJaYzJzb291OEpLVVg2MVNyQ29Ja2VlUkswREQwRjMwdVpaMUV3MDEzTEtSblVwMlRuT2xuc19zbUR5VTd2QUcxUHJnUkJsaHdsQnB4Q2tEa0k1UEZGdFNES09xbjA?oc=5",
+      "published": "Wed, 18 Nov 2020 08:00:00 GMT",
+      "source": "Stimson Center",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "The Algerian Court of Accounts (COA) Implements Cooperation Programs and Engages the INTOSAI Community in High-Level Regional and International Events - INTOSAI Journal",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYmcxeTFUQ2d4SU5NYmItQ3c1TFdEM21XY2NCOEhoRDkyMU9Icjl4TEE2bmtZVkxlVUZ1UDNJZ21YS0xrTG16Q1dOS1lRcnRXR3VvV09PSm80Z0JFMmlBaEdLV0p6SGJDMUdpWk1yWTM1MFIwZ2p3WVB4WE1FNXBueUh3bXM5TF9SR2I3MkhlekUxdXVLdEprTzFYSlg4MkN1NVpySllNZEI5bDRYNTl2Y1RFNzJkNTZhVExSTUMwaTNTUEFxRFpYRXVRNHQ0M0pJZ2xYVUdCdFFENFVNcmYwZkZCd0haZ2FSRHQxeEJ4V0dra1ZsRFhXb1Yxck5xcDk5djNaV1Y4UQ?oc=5",
+      "published": "Thu, 27 Oct 2022 07:00:00 GMT",
+      "source": "INTOSAI Journal",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "‘Zero Paper’: Algerian Universities to Stop Using Paper for Dissertations - Al-Fanar Media",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWc5bmhQSEpKajJBNnVSTzB0RFlCNHZJLWpfRVNSUWVtWUlHeWhHb2NxYl9ka1V2Vm9aX0pvWHhka1ZQbTNSeENGVkluN3pXYm1zRVpZSWVMYXgxa3pTSTJ3a3VydUFEbmE1RG5vSkF1V19KZHBOM1VOSURIeVZIbUhhNzBUWTJuOWVqX1VMQk91REZNM0NLbUUwRWpiWFVwcFlQOXdTNl8?oc=5",
+      "published": "Sat, 12 Nov 2022 08:00:00 GMT",
+      "source": "Al-Fanar Media",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "شهادة دولية لمركز بيانات البليدة - خبر برس",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQOC1CY2ltTmhqakJRNHdQcWtsSlN5VTl1RGNjbmpOZWUxeXVld1lDZFVveVdyZVpWNkd0QmFTQ0d6a3RGWXJCamQ0UWRyWWc3Y2Y1V2pRZXVOT29pTnJBMmo2aExuOXphX0VuNThpQWtra3lEcWNkQlBPZ2xEbGdmcUNyQWpNa1J6Wi1pZHROT2tyMDlRNXA2a1RRcVZkbTloblY3WlNXQzI2WHZIcWdJbWtiOUh0Rm1CUTRGVTFrOFpsQXlqOWZ6S05iYV9XbmtsLVFEWGlLczRLd1ZEblZpRzhFOUM5cHpJbDZ2aURtT0tNdGJ4ZDhJbGhCdzU5SmYzTkkwUHlNTWhUZU11OFhqYXUxOG1NRXFVLUZuU1AwZlprVDZDcVJsNUw5R1ludGZXeWc?oc=5",
+      "published": "Thu, 26 Nov 2026 03:46:55 GMT",
+      "source": "خبر برس",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مركز البيانات الوطني الثاني بالبليدة يتحصل على شهادة التصميم العالمية - الأيام نيوز",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNHJIcU44cmtoM25HaHdpcGZyM3ZkZklTRHVSUFZGZC1lbHdwMjhVdndiQ0dqRWZNWG9qTnFfSmdfZjRFVmtpbm9GaGs5blRkaTBBUnJRcjhNVDdqU1ljQlhHSHRDbXhobEctc2Itc3k4NzBmTVlFb1g0dGRyOTRtaEZtTW5XMU1NZTg3cXVDVXVLTXptcDQ3Z25XZU9iTzRUN1QtX1FJNFVoWlFtczdaM0NHeWVtNTRjcUxrVjFKRTcwRVh1dEZNSmpYd3lKM2xYdVMwU09ZNnJzbG8wNWE4VFhQQ0lPN0ptaWp4T1FiOEpBbk8yamRLYUdIRlBibXFvQTFjZkFYZ1ozQnQ4dVNOTWtLbTRILTVqcW5FNWxxT09iNVM1LTNLVUhFejY3N2d1RFp2N1R3RWQ3Nm16LWc?oc=5",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "source": "الأيام نيوز",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مركز البيانات الوطني الثاني بالبليدة يتحصل على شهادة التصميم العالمية - Elmoudjaz",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGJFZWdiX3M2bXZsdGI5U2NKU05LMzlkNm5VcjRnVGNyaWlsTWVqbXpXLXgwOTJHVDlRUlJPNExvdkVoOG9xTm03dnhBRG9GcHVsbWdsWWxZZUFPVmg1V0h6UGtuVHdvZFNNb2ZaN1gweHgzT3lCT184Mm5QaFY5Z1NZVUpPdFZ3NEJmbTB4VVF4cVVYRDVZc0o3R08?oc=5",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "source": "Elmoudjaz",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "المنظمة تُشهِد على خلو الجزائر والأرجنتين من الملاريا - World Health Organization (WHO)",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWUzQVh4bXVTSnFwVl92WV9fUXZJZm1YMG5YeFdPenprNWEyNFF3aXNnY0dDUGZwOXR1a2J0RDVjVk5RT2tRMUxYNGtqQnFfZlBLay05a2VQeGVRMWhJN2RFVWJmV0wxT0J2QjhWTzgzcWlMZUdrMXVnMjZLZlotaFdMWjBiaGVYemlXWVdRVVVWRUhndzlXZjZ1Zw?oc=5",
+      "published": "Wed, 22 May 2019 07:00:00 GMT",
+      "source": "World Health Organization (WHO)",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "الجامعة الجزائرية تكسب رهان الجودة - ech-chaab.com",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUy1kUUx5dUtIdmV2dlMzM2U5VWVaV2dUOHhlOG8zYllYbWFHNVRySFZQRzBqbE5wN2tzQXNzYjU1Z25OaG5UZ2laX0xzNjI0MHlmSFJ5ZkxUZVhRazlPanJuZGQ1ejhJV1A5Y2hRWWNQTGViUm5xR3VpZ3VOeVFSeXNkbTZLekp3T2V6d2NTUy1OQV85cDVweVhxWGo4ckludHVpUmhfM2MwWlVhZXloUWVuWktyZ0EwU1Nvd2tMOVNWWUNjNlhwZDlta2tzazJWZDZPMnRYb29SWmQzZkxoLVRZblhvTXpxcGZybWpDY3NKT0lrbGtxNG1XYVJrZ2k2clduVWhVNk5EZ21oQjRNV3psVGR1ak9yVzRFQ3kzdmxCekk2WXdoVFlnaEdRT3FJRmR3bmFXWE9kN1R3QnBPa1pfRWFNekFkR2c?oc=5",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "source": "ech-chaab.com",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "تصنيف دولي لمركز البيانات الوطني في المحمدية - الشروق أونلاين",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNelJDSG03X2VLOWVlNkVTRnRFUFRubHFyM1ppXzlyc1BTRlMxTXk5dTVENXJxOVNzM3JDdFNHbVNpeEV4WXFxZGs3eWVGZW5YUGIydXFhRjRsYnVvY1hCeVpCQUlkbmpaRGRBNTl1Z1JLSXdEc1dxd1RKazRsYXo1YlhoYUFsS3BCdHVLalExZlBFNWhXaDhXWGRjaXhQMXQ2VThCaWpRb0NmN3pRM0dEbmNHWkI4TTA4aHZVdG1pNGt6MFhvSHBIeXZLNjFidFpVTWhob3Nna3d4eDNMVTREYTdMTXdwRU9BcVZ5V2JRNmJOM1MtZTVtUEtMR3RvaDNSdEVlMkp3R1NHV1NPVmI5LXg0ZTR6d3EtOFpWcjdPYTdEcllsQjlTN1hiZUhiUVdMSU11eEYwQ3Zra0MxMVBwRE5fQWhZYnFqSDRBVXJB?oc=5",
+      "published": "Sun, 22 Feb 2026 08:00:00 GMT",
+      "source": "الشروق أونلاين",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مركز البيانات الوطني الأول بالمحمدية يتحصل على شهادة تصنيف تعكس نضجه التقني وجاهزيته - وكالة الأنباء الجزائرية",
+      "link": "https://news.google.com/rss/articles/CBMixgVBVV95cUxQdC02Q05xVUhoS0RhNWRZMEEtNVVObXVnZHNrekQxZ2ItNTRFV2docFJTbjFvcmZLV3hwdGE0Yll3cFk4VzdiSDhsYktzbEo4bjRFeElVWldzMk5QSzZMcTFWSDFwYkh6V2ZDUVFJaFFHZVVFSkZRNUZXYl9zNndzX3doVVJJQnpLdkNKSEdTY3h4OEVtT21MdHVyVVhTaHYzcWZQUG00VUdRWU51QmdqcmpISy0tQXNZYWFvRWlkaEo4VGc3bGFBYUZteWR0VE4wOUgwSG1ORXlaMElkVjRBT2xRZXZyOTRCSk9WcnBxWnlIQWlhRVNFbkZ5LXUwOVJSWl9tRFMwSi1HTkN0LUVxVkpSN0pTQWh0aGw3UThmanVPN01lR0Y0ZE1JY09YRGpfZDdUOUtCT19LcEFSYVc1RnEteVpocXBodmFmc2k3Nll0SUx3aHItUUFpQS1nM0ZnUW5BS0VLQjJaNHRTQUl1bld6QVZIakkyejZXcFFxbmUzRFN3Q0dUTy1fUndxUzA0M1B0allVMnRIcm80WXNZaGY0eENSeW43b0o5TjYxdmpQQnZOc01KQzgwSzZQOTN1LTlwSEpqVWF5aXE5b054U1BKVnR5UXotRFBweFdfVGo1MThqZGFHU1E1V1VuTkRzb0tuY1o2SWFmNERnZ0lyUWhnUHZHUzRITHMtZjJ6VXppOERHQXBhYi1NVlRiVWNDVzJJOUs5NEo5ak13bGR2dzlJVEFZckVMVVhSdm9MdlBzOVdjNUhHaVMtZnFrNjdxMF9ydHBHT2pFVC04c2RvVzAzaXJfbHJUXzluVWpWTjNkSzJ5ZDlQblJuQVNpNXd4Y3ppQllWX2VZRlppdlQ1WWlDN0tjTXYzcFVYRFZPMW1fZjB2SDJvaEpURE40YktjdTQyMWRWdGJudWNnTXJGYy1hLXJOZw?oc=5",
+      "published": "Sun, 22 Feb 2026 15:42:50 GMT",
+      "source": "وكالة الأنباء الجزائرية",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "“بسكويت أوريو ليس حلالاً!”.. القصة الكاملة لتصريحات الشركة وسياسات عملها في الدول العربية - Arabicpost.net",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNZFJfVVhkc1d4Z0preDhid29jNFE0SHF3dWJWVTFQU1JNX2lyZ01Vc0ZWN2pfdjNyaFhsSFpGNFZ5aXpHRUtmSWxVLWZDc3dOaVVHV1dfLXFuSzJOZkxkM2dndkVKaTJHclBEQlZKNGpxaVVJSGwweFdFM1ppN3BDN1Nhc2k1dml2amZNa2k0Z25UWlU4ZVlWUXJ5LWdiU0w0MGZrT2lvaHd4UHdub2dRN2psSE1tNlRfSDVEMHFaaDhzZmV2Qkp1WERpRGlmMENYSkZMQ241bnp0SkVJdGpScnFydEphb0VFaHdaZXpaMWp2SVhLQTJHOU83ZDZPUWRfZU1XTnlweVNzbzFGcEdqTUtBU0lIanRpUEVUYVY5VWUtMzE4bGlXVmZ2ejgxLWw3aHFQN2d1VnFFWU12YXBHMEpiZm9UWmxGM0Y5Ym1LaDVoWVZzNVhTZVEzYUZzMmtRSVRLTUFrQndDaGdC?oc=5",
+      "published": "Wed, 28 Dec 2022 08:00:00 GMT",
+      "source": "Arabicpost.net",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"لافارج الجزائر\" تتحصل على شهادة ISO 14001 لجميع مصانعها للأسمنت - تادامسا نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxONHdmQ3hpTUt1SEFRNDYtLXdrYl9oc3VKZnpabERFOVdoMVJtYnBjWWh3YmRTNGtyall3Sy04ZDJsT2VaMHZvTGdCbTRKaTY1My05QUVJQU1IaWFIN29RQnJMaFVOSEdQQ0ttazV6MlU2WDhEVWJPNUNrYUw5dm5HWHo1cS1IcGp3b3F0LV9VX2FCLXZOQlRmeXhSRk5wbTNnYlFJazNneXo4dm9BclhLUE5UZXJ2Ti1oM2hOellqaVhzRnpCb2lTSGZuNFVWR0d6RFpFd2hheXJJdTdSSE03UnI1NVUxS3g0U0pKMkhFTUhocnlvb0JGMGZWaWh1S1lUNWhGWGVva3FlMXpZSHFoSS1rV2pOTVBSSnRkRkdSQzZ1cXh2LXhERXBqZTY3MWdDOXRIeFk0NTBPLWVQajJQOA?oc=5",
+      "published": "Mon, 26 Dec 2022 08:00:00 GMT",
+      "source": "تادامسا نيوز",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "هذه هي المؤسسات التي حازت على شهادة \"إيزو\" - الجزائر الجديدة",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNV0N1cXl5SUd2UndPLXpSWTJHQ3N6TGtPZnc0emoxbmMyVVVPU2VTZ0cwWmdVSUNlSDJ1TTRqUTJRMXY1NUxlYmo4ZUl6MUVNYUM2dVVrdHdnbi1qaUx4YUJncDlIZDJHZlFhdm0tQWVGVlZScURvM19pajlGUG50all1THdZVXMwSFJyMllnUjlOOHhvTU1MSTlCaEx0aVdXaUYtM2QtcWVKYlRNWG51UlZiOEZCSVdidDU3b0tzZnZCeTB0dUVnb2tHcV9acGJtVm5wZDV4VE5jRkU3VVhqWUY5TGlvUDhIZnF0TlhnMHE5VWgtZ1hYLXc5NFpCbEVXUDEzdi1CZDRxUGNWaGNqM0lnc3ZlYTF0cERBQk5lcGo5dS1XUGpoVzhBN3drMW1vZXlrUnNzZm9OeGZ3VWFRcmRFa2tUR1h5d3V3Mw?oc=5",
+      "published": "Sun, 17 Nov 2024 08:00:00 GMT",
+      "source": "الجزائر الجديدة",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "اتصالات الجزائر أول مؤسسة تحصل على علامة جودة الاستقبال - الإذاعة الجزائرية |",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UcEhVeGRJWGN4a2FQMW0zaGFwMlEtZlh5S0FYQTVwbzZvQm9LbjdmUUc0TGM2R0NvQk0ybmRqMG54dnp3Qlc2Wm1MaDc1eUE2bnVTZA?oc=5",
+      "published": "Tue, 12 Jul 2022 07:00:00 GMT",
+      "source": "الإذاعة الجزائرية |",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"كيا\" العالمية تتعهد بإقامة صناعة حقيقية ونقل التكنولوجيا لمصنعها في الجزائر - ElBilad",
+      "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQYnZRU2JkVHhueHYwN3BFVWpQY25nMU05WXJzaDh1UlRRenh1TDFwT2N4M1hZNVNVX19EN0dPQ01xMnExcUtLZWs4cHpkVDBxY1BLdHMwNUZJN09WQTZQbkgweFRXV0FYWHpsSXlkZFExa1VKOWlBMXEycGxieGpJelBVVnhtNWJ1U091UE5zY1EyVjQ2cHdLeWJwVWY1a1RIR2RTcTVvVWwzRFdzdGNMal9sNUdPVkZxNG9uZFQ3dmhHWldBMWp4elQ0MjdBZ3U0R2R4d2VHUzg5Mm5EYVEwYzBrcEFSSmdvV3F3NUdJQUJlNkdmaVJ6c1RiczUwbFRlcEdSV2hiZmdkSkhoNXJydHBOb1IzNWhSSFhfTTFFSDc5UWRqTkpRN0FCWGFvbE9SNmw2VWFVM2pfR0hHeV81MnR2QW1YdXIxbFVYVjZnaVFYcW1wVjBSNzZxYkh1TmFUX2RDVzdLTGRzWmNZOWt2Y3N2aXhpRFpTa3hBNzBDY2NFZ1hOTkQ5UXM2V2lUSmxwLUY0QTFFWGRwZy1YQ2xnaHQyb0RoVmszMWllZFhPSms0S3lJb0VSdmFEMmFxM29GVEpEellBcXdDVnZKemx1dkhfUlZTdjc5NFdWaUdBQ2ZDZVd4Y3Baanc5U0Q5SENqdjQ5dTZMT3RabTl0Mm1pMWNCWF9RNHJYR1c3WExSWTdwa09lMTFFdkFGcktPWjYwcjRHbmZhZ2RNbU9sTnpWbzVuMDJSY2NiNzM0eW9XWGYyUkFFRXNCSHRUeDZHTm1hZk1UM1ZXVEJhYjVXZmc?oc=5",
+      "published": "Wed, 06 Jan 2021 08:00:00 GMT",
+      "source": "ElBilad",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "منح الدكتور أبوغزاله شهادة \"شرفية\" من رئيس المجلس العلمي في جامعة البويرة في الجزائر - صحيفة الرأي",
+      "link": "https://news.google.com/rss/articles/CBMizwVBVV95cUxPZlhPRGVTanl2S01TSkdxd2lmb0JOOHhtWGJzeUpmZW9wZ3ZQUE1vMzRTTTNCNDFRSUJvUkZ1QkdwTnpHV18zLTZ2RzZrY0dlaTBKdmVGd2p4WmdVbFpEcUdKbFFVaXFmN2Y4MGxhTUJwMWRRQk9GdXdPeUZpeDRIbWtQMmVmVFdSV0xXN0p0NXdOVGpkTU92bkc0UTExUEtuU3FPM1dZdHYxNXlpZE1mcUo2ZTRKR3F5RHdYSXJLRXFJWGVJN2F1bDB5Z2U1NnR4M29wRlMtS0FrRUJGa2xXbU10OEkzR2Vwam5lVlFnUlA3aTdUT1YwZEUzeHpvX2lQR2d6a1czM19VY2JqaTc3TC14N1lWVXFaTTlYT3F3LW9NMlB4aTZZdHNhZWF5UHhmb3Ria2Z4WWVNMUY4cnBCazBWOGJmMzIwaXpaWEFmaDNZa240NldqdjZqZm5Edm5FbzZaSUVRVG9EcEpHZGt0bld0VEJBZ29BcFpqMDMtZ2c4LWN1UHVaY1pTZnFsTGZJLVpzMG5CaG9Jc3NuLVpmcHhyV0J1OWV0dEJkeVliQ1ZvRmxJRnhzRXlNTGRYUWFqODNEdzdQN2NVaDBtNmFTOHRsc0FkbnBwcVYxZzVhMnh5T3E0X0FwRzlmRTdFbEphWmJjRjI4Q09wV3Zwc3cyM215RjBGNWFreUliRm55VU9pTzRIcGJjai1fSkFIbHY5eExqai1nbkctc0tZWVZGXzFKNmlzb2FTd2hkMzNUenNHbHY5NG1meGdSNWNWRkFBTlFxVm1rdzJuTDlucTVNZnd3NE1hM2U3MFlWSTFXdklfUlcwM2xsY1hsTWVybGhjdUdUR1RxSkozX1hTYUxheXRqakF3M3NzeVJvQkVHdzA0VHlraS0xbm1vYVBxUDlHQ0tOZGJ3Y0k1MHRtQW00dlBrY0VZVDdnTzcxSXBzQQ?oc=5",
+      "published": "Tue, 12 Dec 2017 08:00:00 GMT",
+      "source": "صحيفة الرأي",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "ترامواي: جميع وحدات شركة \"سيترام\" تتحصل على شهادة ايزو 9001-2015 - Autobip.com",
+      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNbVJxdk8yVzh6cXdVbEQyRlpKekM0QnZyWlgwX1lLdVJfMHZaR3lrZ2dscXhYSlZudUltb29obVlFRW5pRV9mZDVMRFpGTkpRNlJIRzJtU0lNTmhuTHJlNDVjSTE2TFowT21ueTQ5NTRmSDByTFVwWW9CVjA3NXFQT3UxUXJXOFZGSXYxeHU5bDRLOGNPQjRLVkszbEhHcDB5eldDeW1EajY1Uk5XZ21CaHF6dVJLeUlJdzNsMlQ5QUd6ckViMjhYUW1uMHN6N3Y0UkowNGFyaEg2RVFydW5UNW5tSnFrc1VGQ1MtOEVGeklVUWFlUVdfTUdxV3piaElKancxbzN0NU9TTmNJYlkzZUJOeC1PbFFNYzRfelJEZldWMU9rNXp0R2hHRlBkSkNJWDR4Sm9EOU9JbTc0ajd5VVJzRnVWRGk0WmRCNDliQ29PeWx5YnNNT2d3VHZNMElqVWliQy0wMUNNWmJZNGpmMVNWemVwTUdIcUYwakNQSFNmZHp3c25nTUxtV3NjMGZLcG5tMW82cWE3VDVUWmV6RzdKc3E3UjhpdGhBYjl3WDRKdS1fczJubWs1Qm5WSnVpaWlqREJ0cFFxOG1mUHFOYw?oc=5",
+      "published": "Wed, 05 Feb 2020 08:00:00 GMT",
+      "source": "Autobip.com",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "الجزائر تتصدر ريادة إفريقيا في التقييس والاعتماد بأكثر من 11 ألف شهادة المطابقة - تادامسا نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNF9UUGVRaG0wZ3ZyWGoyamh0aUpteWRNV2w3OTlRTXBtWl9RZ21XNkhIQWtBNHVGSjdUNG4tWFNqTmhkVWVJaGFwTXktODE1TVhkS2YzTW55NVlaamJxbGlLSVlCQkpkVnk2N182Ry10TFZQc1RNcml6Q21fSFZPNEh2S3ZDdjc0TEY5YzRSa2l5bTRTM3Y0aXBVd2c1TmxTUjVra0VyZ3FIQlhwY25iZm5TSFVjUFhvTVB6bmdNTHFVYmFhWGNLRlhJaC0xM1FMNzV2ZThvOHRBVWFCWVlOMExBcFVpRXBwb3VHMHoxZ1NsSEhjaFBHRndxYzU5cWZMYlVHUklDRC1uWVU5OHI4YkNZbjJwRlUxSjMtZERaVUh3Zw?oc=5",
+      "published": "Sun, 17 Nov 2024 08:00:00 GMT",
+      "source": "تادامسا نيوز",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مكاتب الترجمة تفضح الهجرة الجماعية للأطباء في عز الإضراب - الشروق أونلاين",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNaDNPTjBQdGJNdHdfblJHZ3U4MW90d1hpWWp2eXdnSU03RGhydmJUekVUaWRDa0M5TUFaOXZ4RFpGcFBucXh0VFNjaHBUSmY4VURid0d1QzVkT1V4bDl3elVzOXF1VW9lSGxHdFd6d2NrZnNJcVNtNjJpTEFfblRPSURBU3k2QUNhbkZOd1JHLVJMOUR3ejE5d0JCZjNTWWhZdkpScWdTVkxOZVgyT0xxM2ZSd196aUdOaXdRYjdENnZKU0dBQlBhd0ZTU2syVHgyVlROdjNaZW4zTjdHYV9wNUR6MHFsdmtybEFxWGNuWkp6Uk05NVozSjh6cFFDNjFRSGtDZlY2VFpzaU9QV0YtVngySW90RmJnaHJSekx3WjFwc1NLOGJxbE5OdUNsaTV4eHlNY3RZMHhCaFNTQXhOYkJTb3JJUEtobG9kTw?oc=5",
+      "published": "Tue, 27 Mar 2018 07:00:00 GMT",
+      "source": "الشروق أونلاين",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "شروط جديدة لتصدير المنتجات الفلاحية نحو الخارج - الشروق أونلاين",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQdHR3M01PeURGYWNwakMwYjVySTVQRWtmcXlzSWRqeGVkcDhkR3k3SlB4THZQazVsM2t0QnMxVF9GWkNpNmZMREdJcmdXa2ZSWktzR2hXTHFxZUVSZjl5OEF6SG91bzREbHdZREhVeTd3Q2JEQW9uMVhPY2FHRl95OHVNbzlVWjlVaWRleEZPbC1zRWdxaEN1UUU4bk5fZjhxU1ZibkNWV1ZSZFhLdU40azdwRzZSZ0RXR0RpcDl4ek54eTVSVmh1aUpHR1hyRUdDTzl0QU1IUXNBTXUzVGVHcmlPVnphTDdudlNqaGlqUW12ZGpRdmVHdm9UV0tPQUpRb01OdE9SRFVOajFwdXR6SWF1ZUs3T2RxNXFxeE1vTHhuRXBxb3dzOEU2N19uSGxWak4wVkRCMzFKR0RSYmlCZ2ZmTDlkVXlnVy1BUQ?oc=5",
+      "published": "Tue, 07 Aug 2018 07:00:00 GMT",
+      "source": "الشروق أونلاين",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "confirmation bac Algérie 2026 تأكيد تسجيلات امتحان شهادة البكالويا - elkhadra news",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPaFc5RzJ2eGJwRUdYQ0IyMEFINnBUY2RGSDlCUzZfcjRuVm1HblZucktVU3VVRFRNOXJPdXpOUHFuT2E3YjB0Z19QbFJEWFpRdjBndUhvMjdoMkJEcTNWZHh5SVJqdjlWNFItTW9ONUlnWDEtc21ESEpvalVHaVdpdTFEZjBLN0pialR2OHpRMWo2OXlYekJvM1hOWC1oRWRKdFhTY2tsVjN3bWxfV1hwQ1kxa0dDWGRWZFlmQTRWWVBNelRfQzFFSFdISFVueWFidXJObTh4czNXcDdtM2t6ei1NLXJNU3BTUW1nZk1fMmFvWjd5XzQyenVDcmpOc2diVTRMeURDQl9kNGxHS2NtWWxoNWJvdy1yaE1DRkMzZHRvY1hnVXJMWDhuUExLMC1WRFV0bnNQQkpSLXFMVjgyNzlRLTNWY2NT?oc=5",
+      "published": "Thu, 01 Feb 2024 08:00:00 GMT",
+      "source": "elkhadra news",
+      "query": "Algeria Certify",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "Le Mozambique, le Niger et le Tchad déclarés libres de polio par la Commission régionale de certification de l’éradication de la poliomyélite en Afrique - WHO | Regional Office for Africa",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IUVZKSkFPMkF0ZFhYSnVpY2tBenBRcXFMT210RnpUYXFUOFA4aHdGanlGSlhBMGVRY2szOEgycm9rMk50SDNqQmpIZGozeTl5akNUQ2hkLUlpZWhEUUxCQg?oc=5",
+      "published": "Tue, 28 Jul 2026 04:46:31 GMT",
+      "source": "WHO | Regional Office for Africa",
+      "query": "Algeria Certify",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Liqeessitoonni mootummaa Itoophiyaa himanna jechaa turan akkamiin waliigalan? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxVW5ONGhub21oVWJXdEFzem1pMlFGV2M4d2Z6Q2o4WGVDc0ZMTV92Tml5NWtJZ1FieDFTcHRId1ZNNXV4bFNOTi02dzh6MXhBOWVHTE5nYkJkZVRPdWpIUWZ1NNIBaEFVX3lxTE1tX0NlWkYzdEZpX2hIYXN5SjlBSXVFNkFrNWtSYjZxNl9HNVhFeDdINEN2Y2tFUkptWkxZTUtNU1BtdzlJTWkzWFZIaTYzNlhrbEhWNzRUekwyNVVPTXFEVEJWOEN6M193?oc=5",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Manni Marichaa wixineewwan labsii waliigaltee liqaa 2 raggaasise - Fana Media Corporation S.C",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXU5OXN2TUNQNWJ1YmdzNkVkX3pnQ21tMzlLc09YbFJIN0EydzVyTzg1dmx3NElobGd1TlloRkVsTUdUQnZTQ251eTYzOTNYMnNuam9abkJrVngwaDdRRHF0SnZKcDNUYUVnY2p5R1YxeEd5SHI5RkFzQ2E4czdFOEZBOXNjekh5R0xza2dDU2Z2VW1kaEZmaGtibFRiSk4zaVE?oc=5",
+      "published": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "source": "Fana Media Corporation S.C",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaan akkaataa hojmaata biyyoottan garee 20’n dhimma fooyyessa kaffaltii liqaa irratti Saa’udii Arabiyaa waliin marii gaggeessite - Addis Standard",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcTlhVF9NcEtjOUhMcVl6Q3lpcVMzVkZBWW1IMGxPeUJMVGQwQkJORzRGREdKZVdhLUQwZGE0d3VMSXhsdldlZEdfbHl6ZWxCTklMVkVhb1NyLXFuWE5GMDZQRWZaZnMxbTBGVXdibTlqUGZud1NHVXlTUFdXNVU1Q3NDSUNxM2xRNVIza2NFdWw4Z0RPaEZlZEljMndTeHljMG5Lc21lWjhWS3JseWRrNmpFX1dGaldlYzhOVlhOWmRqdDdmSVNYaVVjdi1MdDVxTmNVZFVhQmRnaWwyWHlydHFKaW9UZDBpdkpUdHhfajd4TE0zcXhxbTdHNTdrUzNJVVE?oc=5",
+      "published": "Thu, 26 Mar 2026 10:04:52 GMT",
+      "source": "Addis Standard",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Dargaggoonni liqaa fudhatanii daldala jalqabuu 'sodaachuu' hin qaban - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xNlpVSkg5Mm03T1N6dFc4VFdCRzRzQWRxNWRnN1hFckw5Y0ItUkd4WGV6MmRiVWpoSjlZWFZBUzhHNlZIZmRMeHdaZ2EzNlNwVGFvUGVUaWZoUGVHck9qM2xPNNIBaEFVX3lxTFBkeUtkcjBLWmREc3diLUZCLWpXOU4wTENwUnJBTmhiTU5IYzdpaGt5ejF3WmJFT3pydjBhZWdZejRHdW8zOGhwUXowSXY0aTUzT1U5cGQ3QTZnTHFUZXdVTzg3M283UlRn?oc=5",
+      "published": "Sun, 30 Nov 2025 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Tajaajila liqaa diijitaalaa qonnaan bultootaaf kennamu cimsuuf… – Welcome to Fana Media Corporation S.C - Fana Media Corporation S.C",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFhhMVlrSjZGUHVYZWxTT3RBcUZDV0M0eHJ1S2lhckUxZ0JZN0pFQlQtRlRaaV9rMEZYQndSRDNzVnJBWm5aYlMwMTZKMVdrU1IwU2w2dk5vXy0zbEYyMFMtVEhOLUY1SkdfLVNTYlpjZ3E5TTUtMktjUkR5ZHIwN3l2NF9adE5JQV9pd1hHRTVHeEMtTXhyRGp1U0MwNTA?oc=5",
+      "published": "Tue, 24 Mar 2026 07:00:00 GMT",
+      "source": "Fana Media Corporation S.C",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaan liqaa deebisuu irra deebiin mijeessuurratti investeroota waliin marii jalqabde - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5Y2lCVWFjZHFqaDlmY1BQdlNnOF9tOE9oYnlIbWJKTHJrbFBXc0l1dl9maFVhZ3BfMEIzaFNNbERsczY1MDhlMzlwMjloMFVkVHg3c0YyaWZLc0ZjSndyajJHMNIBaEFVX3lxTE16UUF0THdLeUVMbXVnN1FvUHJLOFpNdl9jX0s4NXFMVnJ4aDlSa2tsSWxzNmVPbm5faFItOTZMOW5vMWctRm1GZ2hFS3hPU3J2YXdJaU4tYi0taVJUUW5WVWJRMXZVWFkt?oc=5",
+      "published": "Wed, 01 Oct 2025 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Dinagdee: Itoophiyaan liqaa haa kaffaltuuf liqeessitoonni yeroo dabalataa kennuuf jedhuu? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53ZDB0MUZWTnpqZVNxTkhBTV9DV21zMUtSa0pEeElfOGJXX3Z4MlF0RzdkUXRTalROejVEcHREQ09PM19Ya1pHZXhPRG5hWnFtOGVVc2tMdE5IdGRweWNDM0tXY9IBaEFVX3lxTE1mUTJ3M0FaSHExNFREQkZjNzhfV284MFBjRWdwTEpDc0lRd2h3VElFdWZIRjdMWFlGTjFSNGNBbjc3NkhoaFJ3YnpRMFB1c19mRldTcDBGNnV2Z1lfTTl4UjVSYW5ucUR1?oc=5",
+      "published": "Sat, 05 Apr 2025 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Liqaan Ameerikaarra jiru doolaara tiriliyeena 37 gahe lammiilee biyyattii yaaddesse - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvVDhUblkyZzNUSDZWbGNTVWFJNUxqM1pWRXJvWDFyam04eXY1c0tSdTFkUklNV1hJekIzTWpnOUZRQnZXSWxEVmRodlU3ZGd4S1ZRUlNvQWdfOWI3TzRpZW1sTdIBaEFVX3lxTE9lbDhFc1MyMkpESjNJUkhxUXNBdjlDNXN2bzY1eXlWeEk3WF9lSVhqRllVOWNRYVMtVHMyRUZMTUJBZlVWcmdPb0c4dklHT01PckFNX2VtbjNpQ092WS14RmFNTy1RV2tR?oc=5",
+      "published": "Sat, 05 Jul 2025 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaan liqaa Chaayinaa doolaara bil 5.38 'hamma tahe' yuwaaniin kaffaluuf marii'ataa jirti - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SSFlWTXJXb0J5VnY0UHY1U0FORWJQaU42YXI0Y25LQkplREJfVDlvUzJvaGVLNkx4UE1jNGplSFg1eEJnTmVuTm9yS2JzVWEwWjNaT1R1SllaVVdac0xLLUtzUdIBaEFVX3lxTE4wVGZsVXphcWdCd0p0SEdTWVhtY1pic2h2cE1hYkJObkJzeTN2N0xVSHdBeVBJNlBvamJKcmtxUVZqVkFSeWw5OTV5aFpLUGczYm42WVpKTWVkSUFRbTF2YVZveWFzRkFR?oc=5",
+      "published": "Tue, 21 Oct 2025 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Diinagdee: Dhaabbileen liqii idil-addunyaa Itoophiyaaf liqaa gadi dhiisuu tursiisan - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0M2JzbkJRMlR6Z1JzbmdsX3VsNVNfT0o2cFUzSmdMWVRRdU0zZXNzMnctZWdIZXhBV0hpSkYwNkZMRlFrWmZ6amF1QlJLTFRBUGgzT1hiVVPSAV5BVV95cUxNR0xFWk5Wd1BGclRheDVIU0ZObUpjSXh2eVBVX0k5empQenNrZVV3NVY1ME9DTmtTUjBxeEVrbDV5MmN5b3h2U2Zremh6Z21JYXlsbnJ5dGtJUHA2ZDF3?oc=5",
+      "published": "Wed, 18 Aug 2021 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaafi IMF dhiyeessii liqaa yeroo dheeraarratti waliigaltee jalqabaarra gahan - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlYWN0MTB0aE1iRUNIZDlzOFFuZEQ1aFFILXdfQTBoeXJONlQ4UkNTSVhLVUlqR0gwZW5UcUh2RDBxOVRvMEV0Uk9sTml3Q3BNX04tT3RDc0M5Y0NfaDVDZjlQUdIBaEFVX3lxTE9senJRdTJOSktOUGpGNUpqa2RUeTBPZ0V0YVFydWxoakZTRmU0U0thMmd6Mi1hRXh6STVydEtHNVVuWFlYSmc0ZDZuZXZaRzlFNnE5eGhGZEM2Z093OUpud2FlT3VsSHhP?oc=5",
+      "published": "Sat, 28 Sep 2024 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Dhorkaan liqaa ji’ootaaf ture diinagdee Itoophiyaa hangam miidhe? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jSmNLOTJ4V0xnWWJSQ05va2tzTk9hSmpKbWUtOURPNU1qWF8yYlJHeVpKa2plSGQ4eXhnXzJWN1F2WUhFU0oyeG5KUnIxRTVCeDcyMmMtZm3SAV5BVV95cUxQMlc2amxUTm5jZ0JsbGRzMXF5R1Zyc28tQnNtQWVWMk11em5saFBCME9pSkJPSHdsUlZLYnNnMG9iYVE0VWc4VHVjV2hPaVJ0MGljRURMMzUwb0JBcWln?oc=5",
+      "published": "Fri, 03 Dec 2021 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Qaala'iinsa jireenyaafi kuufama liqaa egeree Itoophiyaaf 'yaaddoo' ta'an - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEWExHd1l6bTJFN2lVeF8yVi05VlhPMmItSjY0OGExWWNJN0JtV0dtVFZBdFY3dWdtcUJBTTVaN3hZYWxlM1hUY0otc3dLcURKNEhHUDJMd2JuOFRaNEpiajZQUdIBaEFVX3lxTE84aWJiUGllTzNkb2V3dWpNRUZRZ1hYWkgxSlFCYVFiNHZFMURaMlRaSmpIWkdEUG9JamhWN2JGcWpoX1A0bTZnZmI3R05MdmxyX0haUlBmQUdXM3NVWmtDVjU0b0psNzRo?oc=5",
+      "published": "Thu, 26 Dec 2024 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaa fi biyyoota Afrikaa liqaa IMF waliin gitintiraa jiran - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xRWM5cUFEa094NVozVURqcTJEVDg3N1JaWlJzT040NTB0RFdlelM1OU1EcDFwNmR2WlM4dDh2RGFXM2paSnkyemlqV0tUMGl4VjFuRWFFV2FuZWZiMWc1MlNvZ9IBaEFVX3lxTE1FVkpLV2V0bHpqRl9kbjFXS3JmQk1uWVJrS3lSUjVwRldPYTVTME10djdkVWlHWFJBV0tvY21ZMkVWS053V2hpUzQtV0tFb1VTVDFDMTRPektpWTNYMi1malZfdlozLWJU?oc=5",
+      "published": "Sun, 09 Nov 2025 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Liqeessitoonni idil-addunyaa Somaaliyaaf liqaa olaanaa haqaniif - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83THVkaEp4MjFUZTlrNjVCOS1hQ3FvMHRHeHJVeUF2VTdSVzF0b2QxUU9xZjExeDFTYnFrblRWS1FRZ1R6Q1YyakZpQjVrWEszTzRRVFBIcFfSAV5BVV95cUxNdW5tTUdMd0h2ZTBEdkZLV0FhSGFaRHAwVW9tcGNla1Z6cU9YeG80SjBjOFh6c0pUWTFfSGVLMDh2Z1ZySlJiR1gwS2FPeC1GQjRCTURPUGM0SXhGRFFB?oc=5",
+      "published": "Thu, 26 Mar 2020 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaan tarree biyyoota liqii kaffaluu dadhabanitti ramadamte - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sTE5DWTU0MU1fbGlqVTBwcWkwYTlqSXZQT25DcHFkU3NrSjJPUjJpN05wd25DU09iX1BrNDJScGNhQUoybkxzdHc1aWplTlJubmFBbTA4c0lGWU9VeHd5SEJaWdIBaEFVX3lxTE5tY2h5a1FISGJPNWZ5YUtlTzlCazJSSHNXNFF4cmtRcjZzY1pvTHVqMy1pWWcwQjdMRnc3MVZoTU5WQTYyV1RzSG9acVdMbnItUGYyTGQ4MEx5Y2NhblZOYjE4REl4OEhB?oc=5",
+      "published": "Fri, 15 Dec 2023 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaan dhala liqaa boondii kan hin kaffalleef maallaqa dhabdee miti -Ministeera Maallaqaa - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PNVFrNTg0RGZkNkZzczJ1bUVLNjNpODRaUkM5aWJ0dFZ5a2lZYmtxbk1pdEpiZktHMUI1TjVtNW4yREd3czBSUnU3OTMzc0FObjJ6Tk40c0tacklNTENnZ3Y4TdIBaEFVX3lxTE1SRVFuNXR6NG5LM0dQTW1XSGN1LUtFXzNScUh1V0ZLTG14a1V0VzhwRGNmTGFDdFNiSExwOEQ0ZXJZWFZrWldYcV9KSEp3eUZCdXhobExJTUNfYXYxMVlURlBuWWQ0cFUy?oc=5",
+      "published": "Fri, 15 Dec 2023 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Yuukireenitti butaantaan namoota liqaa kaffaluu dadhabanii caalbaasiif dhiyaate - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04dE4tQkU1dDkyQXBPTHdXTTZmUVRnNkNtTHZ1X05zUjZUTEZsUU9xTVFNMG5WN1J3SHpPeXBBdzZ6azltZmhtZkZmVmwxTllhM1RmT2FGS1jSAV5BVV95cUxPbkdMTnozLXZjY1NndFdVVzBiUFRQSU1mcFB1ZWFNYzNZX2hWUUNQcXpTczNTTVRSS0lFczYtVWNpdTVuTmpDWk80Qm93aWxQWlA1N203VlluV0NxbUF3?oc=5",
+      "published": "Tue, 16 Feb 2021 08:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Itoophiyaan marii faayinaansii Waashingitan DC irraa maal buufatte? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LMEZ6d3BJMFJfdjRQalJDWVR6SC1pYU15enVyT0JpZ19hM2hXTGJfalltbHRpN1Nna3FOMXUwOEp2U0VrWnlRbmJCLUdoTlBFZkkzOF84TGIxamlDaF9mWk1Ka9IBaEFVX3lxTE1xMzZpN2R4UVdCV1NoNVF6eTBlaFlmQ0RjRFBwRE1TVDhiNDZ4MXRQUmQ1cEtSU3dHTGtCZ3lnQUNyLXM2bjhEREphbzdDQUdhYW8yalpiV0lPUm1USFBWTzF2OFB6OUhU?oc=5",
+      "published": "Sat, 18 Oct 2025 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Chaad liqaa Aangoolaa doolaara mil. 100 looniin kafaluu eegalte - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wZWVVNEdIVHpIblBpOHAyUkp0UDR3ZjZJVTVmaFF0Z0FHSTd2MWFsOEJhYXAzN0JIT2g5MC1tM0ZQWXMzTk5zZFRJT3NCT0MxS21qajFzYnfSAV5BVV95cUxNZENnOWxHTW1sSG93U3hMUHhKMC1RUjhPbl9KNkZJbEFxX3hlOGFyRHAzSFF0di1ILUZWd0o2cmtYQjZxdkJmRVJWdExIbzVoZ3NGTkpmOXNMLWZfWVdR?oc=5",
+      "published": "Tue, 17 Mar 2020 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Qarshii Chaayinaan Afrikaaf liqeessitu pirezidantii Baankii Addunyaa yaaddesse - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12akNVdWVSV3pUUDRoUEVSZF9KdEV6VUdTOXdFaGJjTFhVSFJ5T0JjQWhTSjJlSjB5aEt1VjB2OXQ2SkltRFZydXRQTXFnOUc4M0RtaHlST2FiXzdEMXNWejdiSdIBaEFVX3lxTE5ENlB3RlpuVEd6WDN3Ry11MGM4VE0zZU0tZ2wxZG1RQl95anhhZ1NpMFRjcHZVbjBfU0tCSEFFbGwtNTVZVTNiMEQ2aWYwX3c1VHVtU2dyTnNlZ1RJamdUNjRtNGJ5dExh?oc=5",
+      "published": "Mon, 03 Apr 2023 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Fooyya'insa imaammata maallaqaa baankii biyyaalessaa ija ogeessota diinagdeen - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Kci1JTG5hbzdsUWVPTUVURXZtMVpzeVlZQTlUNnE3Q3VUVnlxazVwR0NlTDgtbGxHVkJhZ1EtVjRxeTBjOThadTA4R3l6djNnRmFkeGZmSVNkLTd6X2syTlZ4Z9IBaEFVX3lxTE9aUjVDZjBmaGtwWVduWUFpYVFaQWYwMk01bGVsalpQWTMtMDBlaE5wOG1YNlF3RHNjaV80LUpXOGJ0M3ptYmFpVHZ3dmJjWkZLQTFSRUEtQjZYeWhJOV9Nak91VVl2aXlB?oc=5",
+      "published": "Thu, 17 Aug 2023 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Ameerikaan dhala hir'isuun lammiilee Itoophiyaa biyyattii keessa jiran irratti dhiibbaa akkamii qaba? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02RWFmaXplV083Qmx4MWlQeHpWNWlGNHJpc0tGdUFZWnhYSnR0d3g2X2lWNWJkRC1KUHY1RlV0QWlSQlYyRVo5aEpmd29yNU1aNENMUFdZVHNxemJXQ2JJNTFRY9IBaEFVX3lxTE1Fc0hDMUZDejJ3cm05LUhBUHZ6RUEyZDhNaVRfUmp6Nmx0WUFMdW1ZZV9uRkNfU2p3WmZJeWFUZzdubzhhdGJkU3p1dFlKWVI0d284dy1sQU5ha3FvQXUwVHNZZ29zN0Uy?oc=5",
+      "published": "Fri, 20 Sep 2024 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "IMF marii Itoophiyaa waliin gaggeesse waliigalteerra osoo hin ga'iin xumure - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2WU5wcW9lc0pjM1pMaXdXNllqWFIzckhfMVQ0dER6dkdBRl9Pa1RXSEU5Zi1ZeVhPbjNhVGJRV05lU0xBUVgwd0Y4XzU0ZktYM3Z5RlFwYzlyTVN6R2dJN2VRb9IBaEFVX3lxTFAzeFFwdS1VaF9GbWlZV1hVakFlaUtHMFBpVzZ3Vm1GMVZ4OGVFZ3RaOEpDQjNicW1MalZNSDJNZFNSeTFDXzBlSWZEMFhldWVJbVpSN2liX3VrM1NlNHJHWVN2ckFvMUpL?oc=5",
+      "published": "Wed, 03 Apr 2024 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "Diinagdee Itoophiyaa: Deeggarsi maallaqaa Itoophiyaan tibbana argatte maalirra oola? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jZVZZQlZJa0ZMTG5BdndsaVlNaERVYW1GTVZHclVIUGtJSDZ0SWxhNWROZUxLS3dwTGRPdUtVMEhrRTd3bUpDamQzMElIV1pnWmxhcDJobUNRajNVYUlBTzVvONIBaEFVX3lxTE1qeVB6NUhiMldvTkU0bXlsZ3pvX19uWVBXSXR4am5YWEl5OE1fY09TS3h0a3pQdkVvUFF3NENPUG1WZVNuaEhwY0JKdExZWHMxN2VSaUE2cFVEak1jeUtxZ01uZHFqUkFM?oc=5",
+      "published": "Wed, 31 Jul 2024 07:00:00 GMT",
+      "source": "BBC",
+      "query": "LIQAA",
+      "lang": "en-US"
+    },
+    {
+      "title": "تفاصيل لقاء أفريقية النواب مع وزير الخارجية.. الجبلي: أفريقيا عمق استراتيجي لمصر - برلمانى",
+      "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxNek9QMHd4OWNmZlpITnVmVVlySTRHYjNCdHc0OWZqRldZVVYwakJVZ3lGYWlfN25GbHBsX0FTaEFKcFRtSTBkdmJDX2t1dHEyYTJhX0xLVW9MTHFnc1dtMzJ3dmJWVlZjcEJ4V2o2dHRBbXY5cHdYY1RKYWMtdGM3WTNNNkU2bjd2NFFLUzYxRHFGb1MwXzRzbHBnYjFKQWRWX3lGczc2ejFoSF9MR3pWcmwxVlpVUUNNWVJLbVJ6Vm5vVW5zekNwTnJMaHc0djFxQ1JwdEpVMGw5NFR2b0lKTURfelFTd29zaS0tc2RLSWVFUEpDYktEOVA2WVdoUnRwY0EwY1NkLVJJdy1QdG5yZ0J1dnBhZ2RweXRXcF9tMmpyT3BuQjVMV3VmYktEdk43VEMwRlFCdmc2alJzdzVIUFdiVmp1cXhyZzlzUnNVTDhPZ1BhQUZxRlpkR0Z1ZHhBbFJpVzA5b05kcE5fT2lsNGxSek9yb3VzbVJ0ZVp5WTg2WEVrLUVtd3Z5R1dwRTNPcGFYUUpLdTM3SkZUbk9QaTE0TGNkQmRaS200S1ZvVGRnemJrYUFZNGdyWVlUcXROUGJXNnRULUNza1JoY3F3QXR1bVZIekxvUFNMekxSdEJQaXN1NU05cTRxa0tGRWVLZ2dUQmloZ0pzb21JYVRVdVg0X3o?oc=5",
+      "published": "Thu, 03 Dec 2026 10:00:00 GMT",
+      "source": "برلمانى",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "بعد أشهر من التراشق الكلامي... لقاء «مهذب» و«مثمر» بين فانس وعبد الرحمن السيد - الشرق الأوسط",
+      "link": "https://news.google.com/rss/articles/CBMirwVBVV95cUxQcTY3YTR2WU5QaUY5YXdwaURwM0VwY0t2cFpDY1BLb1g2RlZ6ZmhhZldDcUtqdko2RExHOXdEa2FGWkp1NW93cFFTemY4SEVaaHl5MkUtdUtFOXlWVTVRLWlEVXAzZ0VuNVBzVDNOaWNjamFqbF9uekVUeTdiRjVyNWVGbVdyaWdDVjQ2WGUyNGxlR1d4eWhfRUFGWTMtYlc5ZEFITUdJQ08wdTdzTHh2a3FneXVhYXZ4eDh1U0lhSENLVGNpLVZGXzZkc3NidzZ3MkJhOE5xeTZiWXRwdDd6Y0ttUEpqTzFfQ2tWYTZfTk9pVVpaSi1taXBtX0laRXJwYzZjWVNoNDV5bFpEUHNCLWthN2dCZzFQYlVKdi1ZRUtJMWY3ZnhpczNLdnA5U3IydkZEcWtwLV9mUkJ3dkNsbDlfVXV1Qko4dU9zNDlMY1ZCYndTV2JpRElvZWNLRWtpYmt5STByd3R1c3NWdW9EcDNkd2oyWXAxUzh2a1dSd2xvRnJNMXJoczRRaUJUQXYxMjFQc0ZTWGZ1UW9tdExZdWtOMXdHdnBEMGF1b212d1VjZ2l2dTlyT1Q0SUdFWjQ1c0g3bHoxaDFEZVFvaFJJWmlzZzhEdlBZUWJlT1Jtd09wUTNvZTZRZEw3RUR2VUFYWFVLZ3VOc3RwVWRNUEowbE93VW5rQVJUWFFZV1lxdWFOYWFKRUFqaXVXTkdXVHlucVVLb2k1b3VuYWMwUkRyeUJjS1IzUUZEcVVMQWREUTI4Vk41UnRscGhNT2J1M3FTeG8zYWU1b281d0pudjkwTTA1Mks3TjA1LTRvOWM0RVhJZVV2T1JKckhiWDVTdXcwZERQQWdPaWt6Ykp0bGhlTThqSnhEUjJDa3hJX1F3Q1ozSDh4bnl4ajhYNEFVTVE?oc=5",
+      "published": "Thu, 03 Dec 2026 00:11:22 GMT",
+      "source": "الشرق الأوسط",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "سفيرة مصر بالكاميرون تعقد لقاء مع الجالية المصرية| صور - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JV0JrdFFlQjdYOXFkNFQ2d19icXpNWlE4OFU5Q3VsUzkzSGMySVdKUnRaUHFFN0h5alE5cl92NThPMmkxV3dUYV9tVTh6b2p4LUtGb2tR?oc=5",
+      "published": "Wed, 02 Dec 2026 19:43:00 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لقاء موسع في تعز يستعرض الانتهاكات الحوثية ويناقش آليات رصدها وتوثيقها - https://www.sabanew.net/",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HWV9CVXdrRHFacE1DMWVzZldhRHBpMU5MZ3lpSElaWTB5OHZQTXBYMWRaT0ZxSC1BbTJ2SlVEdnExT2tJNmRpT01JdUhnVmJX?oc=5",
+      "published": "Thu, 03 Dec 2026 13:55:14 GMT",
+      "source": "https://www.sabanew.net/",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "بعد لقاء ترامب بمجلس السلام.. كوشنر \"حان وقت تنفيذ خطة غزة\" - العربية",
+      "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPMmN2T0tCajVUVURoa3VqTUdKNFlWOWI1WUxKVzNzUU9sVjZLX01GM3JXSW96c2NIeENKVFQ2VlRWRGFnSHdwLTFEQm1idV9RdmhFVEowOENVZlVFbGVxN2laSlFFSk02NEZXT0p0TjFRaThPaGN6S2c2YWgwYnVNWVFfZUcxdVFZZGh1MDlucmxjZkIzdFpibDA5ODlLLVFuZWtJcFkyRzVhMWJTMVpWTjgtcmU2RmM4dkt3T1JXb0pxb21hSXBFWnpBblRjOUQyb19rc3pxTENISkJCSllFZGJVMGpJcUJTV3U4Wm5HbDJMODJkSmMxRFpuLS1NVFVGczMxdkJlUHQzOWtTem4yS3VRX1ZSVW5VR2l6Ql9jX0trNW9yRUJHUGFCeER1RkRVOXB0ZGQ3dzV5NjN3OXNxalVVemw0WXIyT0RDME5MOVZzS0dvR0kwc2NaSVBmcWNpOUxNS3E4WmNUWDBmQl9yTnFmTlJNd3JXeUk3bU50WlZ6M3FQMUNRR1lPeUFua2NiRmx0UUcyVGNGeGRoZUdQZ1oyQU9jNG1HLUpXZlREWjJDcTRmZEJsUDhxWlVVU0J4aGNCZEk2clRMYWcxWjQ0bFV3Z1Zma2E3MFZTM21sR1JHVjRvRWRIQTRhWGxmRGFiUU1jcVZLLTQtVVM2YVY5MnE3WXNNTm1FcW9LeFZtX19oNnF4Q0UzUkQwWmVnYlhaZnV5VjlvMm8ycXl2U0lN0gG0BEFVX3lxTE9nSGttbGtXQ19UN2liM3hKYUQ3UzJGVlFhY0xnVGJ6cmtfTlBEdWZvS2VMZ2ZNTC1OY2M5U3JSYzFhMmRUaENTLWlkd1NjNW9mMmhPZHYxcDhlSW8zNnZwRHp4SDZQWWczUVQxR0FPbENoQ3JWeGl6ZTBHSWV0Z0d5U0J1b2hDSmlvaWRwS3VvY2dEaGh5RjdNajRQVUk1ZWZIbDFQZ183SjZUNnhUWUQ5S3A4S09oSkhKbmo1QWJHMTVBZ2xjQ1Zkc3NtXzRCcXVjLWtMXzZNM2V4WGplV0xVODctUHdKcXVyUG9ZTkJGMlZ2Z25YM2t1TFFBWUJjNGVBMWtyU0szbjNnUU1XT3FWSV9ZVHpJeWlYQ1F5SjBhdjRrT1JJamo4LUdNdDZmREVwU2hVWUhaT0NRTkJsTHNZUWFwMzFDRlVRV2F5bENaZmVLbXV6bnh2Nm55bmNaS2lQNHg2dkVWemxfSWVwcTRVVFNub0RiZTRTRkRBOTZqdlhIWkVQVkl3X1g5MnRteVF1MnpfOVBtdVdaUG1PY1REM2tDeC1idDljdTB0RWtaSDV2RWVHOXFzMUg1RHRDeVNVa0VtZWJhei1rSzJjLU1rYWZnZzkwZkpjN2NBSW9aLWZFQ0czX2dRZC1FX255aGk5b1p3RVFiMlVmTHZyWERiakhKbjctbHBmbWZ2X1BIR3NON0p2c0RxQ0NaTDhMOTdjNnBBc2tXMzNTRWtLQ0JINEJuZQ?oc=5",
+      "published": "Mon, 30 Nov 2026 23:47:00 GMT",
+      "source": "العربية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مجموعة الأهلى.. رحلة شاقة للرجاء إلى أنجولا قبل لقاء بريميرو دى أجوستو - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQVzY4emppdXJYd1ZOZ2w4WEdQaGtOZGpMMVdSekg0Z2FQTkV6UHBkY200ZVZ6dVJUUVhta2lLZExUZEo1Z0VUdm5HcjU5RHlEemZiTGNRbkFPSFNzYzlXN3FTVjEzUDdObDY1Vk9XYWZFc24tamM4N2lyWk9HUzRVajZ2c000Ujl5cmx4V0VJVEZZLU9YUHh1TkhQV2o0Vks0TWdrUUJ0UWlzdVNONFBlVkU3b1h3dDlmVkJONWlWdTcyMUdaemd3cndSbUp0V3hoOWdKcW5EbWpBbk5LTTBrN0FKbGpOZEtHYlgxZEQ0NVZXRjkyZ0hGYWxZNkwtYV9RemZyelJEQTVrWW41MzJuRTlsVG5nQ3dkUnNOcEwybTk5dzVPdjA1SjJHd3ZIa2FPaFJDZXJGTkVtOUNoX0RKS0RMODgwR0E4a3RpbER2a2F1cUJ5MEg1MlJTTjhrckNTZTlGNHNTZ2xiMndaZldUSlRIbG0yTVB4ajhJb0I4d0NaLWdWTGh0UE15SnEtRzlCcjR1TGthajFydTJjWWRaVXdqcmdGeUpPWnoxbmVpeFp0XzNHYlVPcU8tRFpzR2g3N19idlluUjluaWR5SDBFM3ZWYXQ3R0djTld2RGpvMHJXNm1DNHJlQklTbmR6QdIB6ANBVV95cUxPLTkyY1hmM2tNcW5YSWNyQkc3QlA3dEZEY1pLZzAyUW92UXhGcWpZdTA4NTRaRk1rVzFnSmxDWVAtTVUzYW10SWxOVFF1bFlsS212bDhoRm1yWTJ4SjZpazN5TmtqdmZEdjBYNURzZXR0N3htdjF2eWRheGMyWnlSQy10LW5UdEZWQkRUelM2ZjZFbVlvc2ROZ0swX2txWXIxcjNsTVVucjZ0LTV0ajRqaUxxcEhxWnpHengyUDFiaWY2NWFxdHRFbFo0LUdIOE55eUczM0hCeXFDd1NVNmpwRnFUVHZ0SVh4WkM5TlMwOF9CdVJ2M3RDRFdNbXh5VVp1Zl8xV0kyams2QU5tOW1Sd01DdXZvOF9aUFJ1RWhReDdYODlxaENscWNzS2ZNRXZnZW1oakFucTRPUWsyMWVXMDBXdEp4TFUxMHQ4NkNtVmp6dkhTWjJZRmdhVi1HelQtWXdqUzFKZkdldlIzNDFRVjdiUHpvY2lhUUJWTWllQWJhSkxTQTVVX0xNQmJBSWh3WjQ3bHRGUEg0eVpmRHg4ZFJkQmk3Y1JRRkZtRVktd3gzT0c0cEVyMlJqSk12ME9qOXM3VTdHS2oxWFBMVl9LX3hWbHRCWXdob0NBbFRseTlfVjVYbFRnRg?oc=5",
+      "published": "Wed, 02 Dec 2026 09:09:00 GMT",
+      "source": "اليوم السابع",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "الإعلاميين تحفظ التحقيق مع لقاء سويدان بعد تقنين أوضاعها - Masrawy",
+      "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxNUlhDb0t3RGJndm8zYjVqZnVrSjBLOUsyZTc5UE5VbnJqajVGc2RBSkMtUkdIeEhpbEtRNHg3alNsT1V1VHdkT3lxYXB0M1J3bE8xV2phQURqVzJSNTR5TGcxU21RbGRaQUNIVHkxUVhuMjc0YlF1cTAyV09pc2hJZzBWRDFnbzdtUjZuRG9ZbndWTy1DNFotcnl3UGZIZTdyQlE5VEhKeXR3M1M3clYweWlpUENkcmRSbFV4RW91V3h4bVFXZmoxVWlPUW0wSVUwRkFkUm0wX3d2VFZCbU1jZU4ya0hZRnl4UkJKcmM3RXBPaXJoTnZ5UDM0ekVnMG9lQmVCTWlrMnFyUnFFM1FLeWx1NjlwOVdKNzdwVmtWYWpnQW9DR2RxXy1JdmxYUlhYdEl0Y1BET1V1ZWRpai1SNmhtTm5Mc2FMM3pOTUZMc25BWFQwNmJnbGYyQkVLNG9TTllGWGpwWG1mZnI4anBlMjRFOU5DMGYtMFdUa0FTRGZ0MzFrMGlIVmtFaE5xNlpIRUxBLWdRQ041MUpraDlleUVZWFJFTkx2QUtGZWtLQUhJSWpzQk04YXNobC1EYThPU0hMT0FZRmg0d1Nsd2pyTzVCdWZUSTcwSXdUSkJmbTB4WjdXUUphajVLLXBLbk9kUlpBVzFnQUFubzNLSDROX9IBhgRBVV95cUxPN281b1JYYkhYcVF0Q01Bc1piS0IyRko1MVA1d2Zud3ZaN2psVUxSeFNFR0RsRVBPZmdBM0Z1dUVTRUdLMnNLanc5QU9POEM1Nzlja05ROFJrUWlWQkR3MEhLNlZPdnNhTlJfYUJVZVhmVHFZTlhXM19IMFl2MVN1M3FjZ1k0Wkt2bC1JZ1QtQ21wRVl0U3l4QWtURXhGU1ZFcVpvMFFmVWQ4OWtySEhDdWc0TGZOeU1peTc1emlXaGlNNm1SOXc2LXBxUVpEN1pDMDU2WlFBdW5YRlpTazdWdmY5RzVXMTJ3RERSMFk1aHlFcm56UmpvNl9wVXBfd1FzZGI3My1JTkpwNnRUYjV2RzBGTWpHdERHZ0J2MzhDeTdGcExneVJJRmRnUVVCeGcxNXZCcWRCOTJnc1NDNlJuVWhuSDlidk5sbl9YWW81MXluaEtITERHZlVwX1M1Q2xGZGlicFkxUTV6eTF5OVJyem5OLXpOMVFjbXRhNFVremNickM5N2lRWHcwVDd5Q25ib1lDWGM2emZhYURyQVdfU1pxdXQ0Wmx3cmhvb2VsVGVxX1JPTXV1VnZMQWpMRUFnYkd2U3loWHpEOHQtVHFUb0tDc3NRVExTUnVOQTFhenVmajJRZng0U2JlcEd0dVFHTVVBQ29iQWl4Zk5veEVyUnVaWHJ0QQ?oc=5",
+      "published": "Tue, 01 Dec 2026 19:02:00 GMT",
+      "source": "Masrawy",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مورينيو: حكم لقاء سوسيداد مذهل.. وهناك أمر مريب للغاية في تقنية الفيديو - Kooora",
+      "link": "https://news.google.com/rss/articles/CBMikgVBVV95cUxOS1hCYWNKcHpIZGRCOU5Nc283bGdkMWJfU2hCWUNmeGI2cUFuWTVWVG5QWUl1LUwtVmlyNldYeGNEQWVaRkRTY0djSVVZTVg0b19UNWdyX1FvUDlDVG5HNDNSR3ZtZzlvYnE2UXBwSHplT3lJdGV2Vzl5T1FjVzBZRklhNktLNHJYdHp6dG5VYUJLc01pMVRQa0VCUzNNQmZoOWNkUTNTVFE3NG56YmRFeURXbjhncUxRTTZfSERiNWt4dkRfamRsYlpfVmpORzh3NXlZY1UycHlkVGl1Rk91WTFvZE16b2tQSzdhcmZKV3owdlR6bW84ejBLZVAzaVI0a0NjZTNFSUlUSm1KU1Mtbk9BNE9hbFFaN0tYN0lGVGxQSUVHOGFsTU1OV2FvaFlHbzNNVkNTN2VLci1yT09uNlA2ZThpc1NQQm9XOE9MSVZueEVjQ25IVDRteEVqWmJhd01BWjUydVBaMXJaWGREeVVFU0dxVFNGMWxDSno2RlFkV2JYcWpIODJRN3Fxb2xOY0lBMkNkcmdGb0tEYkJSUXZNREt4Nkp6Tk9vTEVmYXd4RVhhY1FOeVg5RUVkLUtwRTJpRUxPVlNLbWZRbWlwSGZ1NWRFUjBmSHZSLVRxUGV3RktOTWR4Ym1PZU5POWZxQ1piTnlXY082Z05JenlJN2Z0eUpWUGM4RDBuWUZiaWlIY24yeS03VmhaaVFEdUlrX19uTWVKRE8wT3dSVlVJX3FvX0lMX1RfYlRPZUV0dDlvTXZyTDg4ZGFKVGFxXzJTSUlEM2QzZ01xYVdUd3hzVEZheHkwbnRHLV9KMFVzdmJHYzFWUnJENUV6SFJLWmdQaEZfVWxvMTE2OWpDU2hlLW1R?oc=5",
+      "published": "Thu, 03 Dec 2026 00:02:38 GMT",
+      "source": "Kooora",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "الشثري في «لقاء الـ25» .. تصحيح المخالفات يرفع التزام الشركات - الاقتصادية",
+      "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOaVlGbGJWWUFPSFI0NC1rUTJKQm5HNlpvNi1VZElYVGE4dlJqOGZiNjVjT2VDQk5POElXWTUwcjdReHB2VEcxQ0JPaWRVWUxmbGE2VkNnNy1aVFBQZ0dsal9oMEFmZkRoRGdWTWdySDI1MkJZeWhJcThLR2k4TEhlUGwwa1A2X295VENRS2ZSdnE3YmtJaGxXSnVFb0hVTjNJRWc0bm0yUzFPbXN6aTY4U1J0azFXUkRpSWlnVHpRODZpLXJYMGl4OW9GaEZqNWZjME5uWnFod05lU2dyUTM1aG5FYVJDZ0xuMHkwN0h2dUwweWtEWERib3YwdDFZNnk0SWxWRGtUSTlfUmQ3SnhueWxSQXJ6UTdJVWFTdHN4b1J3YWRKYTl6M1VXZzBiTmFRSEtUUGxXZTB6Nkk2ZHMyeVJpUFQyNzNzbEcweTdTVl8xd1E4c3RhTXJ2elZGRXM3RVlsTExHQ0FCeHRiTzM1emo2MVRBbHM4UXFXYjQ5amlxZWN3WjhGd2RHSkdnckc5Q21WdXQwSElWUEIzajdyUG95bnpqRGViaE5hM0dQSVZDZWxLZjVMSjV1RmlRSE1jRjFweGRCdTVnYTQ3SzJSSHBjcWF4eEZOcnVQLW9PZkwyN2RBQlRORVRnRVBXcTJx?oc=5",
+      "published": "Thu, 03 Dec 2026 06:08:15 GMT",
+      "source": "الاقتصادية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"طعام المقصورة لذيذ\".. بيلينغهام يفاجئ مورينيو أثناء لقاء تلفزيوني (فيديو) - إرم نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxMWRkWW83bGs4VlhHenRKekxoYTBJTXJQblN0UUZBY1JJdHltYmR2QjEwRkh0RWJZLWoyQl96UWd5RVNCdjZXdHNLcFpPMmZT?oc=5",
+      "published": "Thu, 03 Dec 2026 06:29:47 GMT",
+      "source": "إرم نيوز",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "بعد لقاء ترامب بمجلس السلام.. كوشنر: حان وقت تنفيذ خطة غزة - قناة النيل للأخبار",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcUo3NV9TTW01UjhsZXJSa01PbWFhWkhzemVOMFFKcVh3MlJSX24xSzF1WllOdXY0X1VHMmJqSE9KaGxFTVV2TENSTTlfMmVSa2NpZEdtR2ZjdlNpRmlOeHE2VVU2UjZpUV9INjhyUXJwdi1uMEd3MXpmSTVYXzFLeTNGdmx0eHpVQnV2NVAwSzJmYjhLakZKQ2tQQ3I5ajNCUkx3NHVCYUNDWEIwa1NiRXQ0YTdBSnJKVkRuQm9SaXMxenF5Q3l4S29hdms5VjhEMWItbEhFOWxGMGhIV0RyMTZmRl8xWS13WmlxdDdLUS1VVEc4OURqeHRYVzM3bXVsRVF3UlAzd01NZlE0S1VmOUJENGxjZFBWaGZXVjFNMlBYdEdLd0lIZ2xJaVViVk03VFZ6SURMbw?oc=5",
+      "published": "Tue, 01 Dec 2026 06:29:14 GMT",
+      "source": "قناة النيل للأخبار",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "سيُقام لقاء ديبورتيفو-ريال مدريد يوم الأحد، 20 ديسمبر، في تمام الساعة 21:00. - Real Madrid CF | Web Oficial",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUHFUWXZGem5PT0hFaFFMc182ajFyd0h0eEhLNUtKbERfS1dQTU13S05aNEtRLUZOMDRic21KNVJteDVOV1FwdUFwOFd0bXMwQ0N6MURrZ2poLTI4cjFxN1Z6dGRxYXpoeHBmYTBETkRobm5fRl9fMlFIRWx6aEpnWFg3OXpHYVViMEZuUzFoYV9EbndiVXlITWkxXzhXSkZzc05aRC15WjZselR3eFptV3F0aFVOZ3FFVjlNMUZ1b1d2a1ExU0VKS3JpQUhGN1FjYTl4TjZKTlJUVkh0YVl6OWY2STBRb000UW5Ccw?oc=5",
+      "published": "Mon, 30 Nov 2026 11:33:00 GMT",
+      "source": "Real Madrid CF | Web Oficial",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لبنان يستنكر مواقف \"مسيئة للبحرين\" صدرت خلال لقاء في بيروت - سكاي نيوز عربية",
+      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNWllMUTlldnNRcHAtZUpfeVFHNjVWTERQU0l5ZWpxakh3NlA3cS1ZT2JZdTVRaDV1cE9nRTgwejFzOGQ4NW01X3h1OF9iTGtoREtpYURpUUw3VE1qRTdZdHczZXhCNC1MbHBYcXg2RTktUWJIX295aXNGZ3VRX0xTS2F3aDVCMVNsTXVrVjNFenJldWdXNU81YjJpbFdwcmJ0SUFyN2Z6UktZcm9OekVDN3lxdkFadUFNTFVTQVJtVzFPQzQ4bExER3Zxb1cwaF9tLUNrQm1nNVFPMk9taUlfTk9uM3RKNEI4eUtHNW50N193a1NtM0pDcnFrdjNGSUtuN2hwaTRiQ3dBdklLdnBUZkhidmppRkQxM2hQYVQxRUNOaVI0UUJLLXoxNzNZeWRaakRjb21UQ1dsQlpMUTRmSDk2MnUwMGg3dGJsQ2hBc0Z4SzhDNmZpbDZtOElKS1pud2dYd2E3cnJ6bmFpWEdFeDVuRzdSZVMwLVUzSGRaenp4Tk5teTAzQ1dxdU54UTZXU0JqRW4wZFhUdHQ3SHdab3d4X0ZUaFRibTNOT2NGT0_SAbYDQVVfeXFMT0dObWVDMHBEWEprLW1yUnZnR0xIa2lwd0U1MVpXblFpUTJQVXdGLUh4cDAtQ0dVNFZPblJMdjF1dE1mRF9lOHBTUVBoa1hOMm5qd1JwdTBzMkN3R1N2Q042RFBxaWhWc3kxaUY4SmplSDRVSFYtWVJSb01Qc2c2cG9hdUJJTmhzTEJFQTdfaWo0LUxHOUFFbmptSEx2TkxqRXpMN0VKQjFhNXFFSk1uVVhPeHlKV1F3NjZwVXBiUXRrWVNpUFQ3RUxyNXFnNkgyOU9lbms2NlZjNjRaZ0haVG1nVFZUejJYbmg5aGVTME5XckJQaUh0WEltQm5HcklqSnFTQUZjNkRPSUlRaUx1dVk5UWRrZUV6TEtvTzltS3h2Qkk0bFFJdnpwVTdqVFc2THJaem90UEdhbDlfSzZSZk1pa0R0MXVOTDFBWGZiRFpYbWUwR0FYVkJuaDNVU0hOY2RLNTBVcExtdHJqS2ZxZGZsYzdBQ0FSR1FUVmNXbTNIdl9Iano1Znd3Y3dMaWRDLWNNWmFJOGtJTkVpUlBhdFJJekxESWdtaUJXWWFhWDZZTWF3c2RR?oc=5",
+      "published": "Sat, 28 Nov 2026 17:10:00 GMT",
+      "source": "سكاي نيوز عربية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لقاء الثلاثة الكبار فى «شينزين».. وقراءة مستقبلية - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNaUhySVByQVJ3eXNodkxsbjRKQ1JfNF9STXBDNlRpOWtialZMZi1WZmFXVU1tbTE5TlIyVTdTQ2NOMVBfaUV4VjhoaFlWV1IxNE9BbGd4SE9JUUc5UWtBaHVhUUwyamd6aVFBakFrZmNhNTVxZElGbGstWjAxR0FwVGFLVmljR0t6US13d0h6dzhEZ1Ftb2tubmJFMWdVNDNxMUNiMm5uS2pFZWtkNno3Q3dUNTZwaEFMQnRmdVprRkZLT3lVSFIwTjF2ZndiZmIwaUJfRXpwNDNSX25UQklTZjNmZ2VrdHBNTTRJSG10QmVNU2ZWbWN2VWRreFhWUnpPVnREMjJUOGwwUlpydndXZ1JWSGFQRjhVNC1IU0dzbHN4SmJCYlZmbU9EZFllai1RMm5Va25wa0s1OEV6T201bWZaMElnTW9PLUdlREVETUFXMl8zekNpMmRyaGdIZ3FSNzBNZm1ETEQxMHVjSkFSaGoyZHVmbzIwZlhTV3Q4eGw0MjBnRzVVVUk4QWJkTXZDNm1XbTlya2dUQnk1QXFkOG5UUDVid0NBNTRuTFY4UWRqY3M4bDJDVWNuQ0pnTFV2M045VGpudzUxa003ZGliNjNHUHd6Q1JJVjdMWldoby14ejgxWTBSeGcyd05oZVktcEVJeFJITWt6VVVIdndUY3FEd24wOGlXNGNLRDFR?oc=5",
+      "published": "Wed, 02 Dec 2026 21:58:18 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"التعاون الخليجي\" يدين لقاء بيروت المسيء إلى البحرين - العربية",
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOeE9CVTZYSHpyNUdGRFZUTWJWcHFtUHp3TzRtWTBNWldtSnhXem5RZmZ0U1d5clN2SE56Rkc2WVU5dTBNRm1UZHlhbHlOQzZ1ajJPOXd4MWpPcUJwWF8wbXNfalFrRVZ0eEU0aGp5RVhXeTRNWm5TVHV2OGlqdzJNSnI3SlhIS0RHajBUWEdLbktPLTBPM21NcEkwNmRaSlVlN2RwNzRKM295VmVrNV9sVjNlMDBsd091ZUpzRWI2QXNERXNVSnp5S0gwdVdRazE5alBCYUl2WDV5ek15SkxGanlZanRQWEY5SUprR1hqZWdzNFgydmw4X1c3ZTZ4MjJEV2N0NVFDek9heFdkSGxoTnhXdlk5LTdYLWcyak5hMThJR296NUJ0QnRsWTROXzYwaVNuS2pDRU5DMUhUWldnTDdPbVdRWkRtMjVyZHh6bHA0TFFRS3ZkdWtSMEJTdVdWNDhqZnF2aTdmRHNpaXpBLW0yNTJ6RFdlaERoVzNqV05NcDdldlZGWWZ3cGdHazA5TTNxeWd2aFlKSThBdjlLWnBuSDhFdU1QV0kyRURsd3c2WmRZNmJ1clBKVk9RY0lrRDBjcGxBOFg1Z9IBzwNBVV95cUxPLWg5TUdRb3p6eUVGWFpQbFp1bFpoTHZOQzdndU9JaEFQSkE3RlZXM2EteWtZRUtWaVFVdWprUjg3a0FoWUZJM2ZlN2lZWXdEX2ZWTWFISjdZLTNQdmFod0cxaEc0VEh6LXZac0VhUTRITUJkdW1xdVBtWEFxcUlnWHc3V1otaTB4eW9kREhaSWtUX0lyODh0bnBjaXZUZGl2YUFYYTJ5V09iNWRJMnZwOHZqQi0tTVV0Um9jTkd3am5Ya3l2cGZtck9zRHVBczktYmltQm5ZUFNUeVBOSjNDdFpiUDZfeXNNR1NtdUdidF9aR0IxQkhja0tQd1FEdGNFWkFsbk9iS1FycXkweGxJampCdWtpRWs2YzY1SDFzZlNzX1hwVVd1dnVFMjBxMkd3b1BrdWtBWWJod21XU25OdUVFS1hSZUJQS2dscUxBMUNlUzYwQm9WNmtTbWtoT3A0TU82Z0pJX0ZkRndqOU4tZGxZbTdhQUYzSzdwSzVlRFdXSmtYY1h5Mi1pSHMycWR4aW9nSVNxcTR1ZVNiMlhHMS16ZlpzQVA0Y1dQU3k5a2w3TE1JZUJmV2RhS1FvREhTeEdCcW5hS3hBVUF3a2RV?oc=5",
+      "published": "Sun, 29 Nov 2026 15:42:00 GMT",
+      "source": "العربية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "جامعة القاهرة تنظم لقاء مفتوحا بين رئيسها والطلاب اليوم بقاعة الاحتفالات الكبرى - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5lR0tVTFB4UWhybGxIZWx2dGtsSHFwV2lGMkxMd1ZzSU9jVWlOaXpTajJCMDBIYWk4NkVNVlhkYWdub1nSAYAEQVVfeXFMTlJMUF80RzR4d09xYkhfQ1YxeFd1dWNKbF9KbjUxLXRpMDdRZVZWR0Z0VS1PRWhuU01wR2hFR3VtcW9LVEd4a0NoQW54WExUUTdrektYcGlwM29xbFY4S1d1SE1WZGh5X1FZWFhGcS1fNEYyb0plcmtYYXZtb1hzRzdzNVFXNVZ3eHJoSXkyZHdWZ1hHcGNqUHV0akVxMXg0Ymk4QzRkZzdmOEhXaWhiVGxFblIxbEoxOUlhakM3aWtnQ09zaFZkOEFsWXlkWEppSlNFaEdtaGV2SjJHZmYweHNMeWhYOGM2X083aVN1X0R3LXMwY3d2ZnQzUTFjZEVTd0RJUk1yRjFwVjRlUWFtTWUyb1loUk1ORjduMDloLUQ4UEUzM1A0S1pJYTZLdk1NUFR1Ri1CbGMzYjBmVW9OcDBDX1ZZZGdBcmhoTkx1QmJWajZybm1ZQ3BMcUtwTG51V0NwVXFpYklqLWt1S19hNWcwcHE4eTNUVHdoYWJ1MzRnc0ZRWk83UFYyc3lJVG1qUkpzRlJpM3ZaZTJ2OS1IS1FTNUdqc0xxWUpLUk8ybklUaEY3Vk5hRFpLdGxmX0ZRWDFJNUVmS1JGeGRHT0xDWGRfbDZTbmI2a2R3MXM5TEo3VUJsVW14SVg5Unl0U1dpOWtOa1hzOWVyS1pLQ0FPVDA?oc=5",
+      "published": "Wed, 02 Dec 2026 04:00:00 GMT",
+      "source": "اليوم السابع",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "​إثر غضب مغربي عارم.. قناة الأهلي المصري تعتذر عن \"كارثة\" لقاء مدرب الرجاء - إرم نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ec3BLOVI3OEk3c2VrSmF3RUpPSW1ZdmxIbGF1TG51M1NVd1NwRE8yRk5OcjI4SkZocVRiY1BIYXNkNnVGXzQwOHkzTnM4cUI1?oc=5",
+      "published": "Wed, 02 Dec 2026 23:07:50 GMT",
+      "source": "إرم نيوز",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "طبيب بيراميدز يكشف إصابة حامد حمدان وخالد عوض عقب لقاء مودرن بكأس عاصمة مصر - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPVnRTZk5yV2dKdXdDbmNwV2lYOEQ1cWNqNjg1SnY4RTFWYzBDZFN2UW9mckFSZjFReXhvRUozbmx0U3AxT3pNZDg4clJKYjVkb29YTTMxOUNCQzEtd3h6N2pabC1rVUFBbzREdFRxeU14SWFpZ0VDZm03czBqTU9uSTJGa2oycDNfbENVNU9PZHU5MTFsc1JQMld3YThOTDFRZzluUkFtUEo5V21STGlEdGZrSXRxUk1NY0FYX1ZIOUdPLTlQSkNOSGg2d0JqdGRoYzdlT1gteVFnS3ctX2tCdnQ5Q3JWcEFYY0VxYWJIRl9ISDYtNUFYZzhyRG1pTjl0M0p3LVRQOXhaRDQwRi1OSjRsc2NUT25melRPcTQ2MmJELW9GWEFQVVF0UlpPem1Ua0VSY0tHeDB3M3NTbnF3c1EyVnptZWZXMUJKRG9DajY3QWRiaFpRTFdwcVN6eEtEZGVRb2dnMXdIZDhZNnlfWVNyZHJaeHI2R1c0bm1nN2xjZWlNX0tiN0hUMTRKbUJodlcxU3kyMGtnNi1CV1JDM0J2dlpNdFZhX0wtRHAzZ2JWb0VtU1R1anQxZ1JoMmFxRTdaUVZ2Q3VSaXZPckHSAcgDQVVfeXFMUG9EZ3pqcF9Tc2UzOVExdFBOYkt2MmFTWHFwTmtuQnRnUWpKMjJvcFRsLVVkWW5Ha0FLekRJT01pdmxNRy16Z0w4UVpLZlEweFhtSjM5ajJkZ0NjTTBFNno3cGJfaGZ2UVM4U21KSDV0VWZPSXVLWEhuOWIyeTVpLUdWMUNIWFNjdmxFN2dONld3MTBDdGNUdWZHV3YxSU1zRUoyaGxJTl9TQk9wRHJGazdaN2l5RC0wWWlMQWRMQlZmcUVyaVJnYzlrUXl2OGszU0F0SUUxbjlOM0paU2ZoVHRUYjNaa0hmY1VWckVSOTU5cDlZMUd5dmFCbkE0WHVSS29FeW9wTy1CQlpUUXpkOTJRYUl3ZWtxTndoeHM2TGZ4RHI5SUduelliR3ZucXFfemsxZ1RKVHViRkgwTDBjSmpTQTlsZjhWZUo1WnhpbVJ5NUp6dVg2RDFfX3d0Y2pUUXVISXBmc21EM3Q4TzJLRVd4TjVNYnNtMlBUcTFDSjdJSGV4dTM3WFQtbWdYN2Rzal9pUnpkUGhLSEFUX2k5bGR3RHVzM3c4WDJXMk5rZUV2QXNiemdRVkZQSHVMbW15dkRDek95TDNN?oc=5",
+      "published": "Tue, 01 Dec 2026 20:21:00 GMT",
+      "source": "اليوم السابع",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لجنة الاستئناف تحسم مصير بيلينجهام من لقاء سوسيداد - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jUlNyeEFyWXRSc1hpbVB2VnZtcHItcmpmVk40UUN2Q2Zaa05iV0ZLMmJYZ1RTV3EzNzhZVEJocmpBRjVSNWZSUHdkMndnSG1Nc3pXT1VB?oc=5",
+      "published": "Wed, 02 Dec 2026 13:56:00 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"الإعلاميين\": حفظ التحقيق مع لقاء سويدان بعد قيامها بتقنين أوضاعها - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ublRNRHlLQTBGYkUwYXJvTXF3Y2N0blZSOTlwNEZLNlVDbjJsaFllV2FLTjlyVGQ2YkRjRGRZNTN3b05WcTQwYVluR3lqdTkyZU5ueGh3?oc=5",
+      "published": "Tue, 01 Dec 2026 19:26:00 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "بعد لقاء نتنياهو وآيزنكوت.. تسريبات عن \"فجوات كبيرة\" وتوجه نحو تشكيل حكومة أقلية - الجزيرة نت",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRDJydUFUc3doTUxpS1RpRkNzOGs1Uk1Jc0N3UUFFYmdXSUZTSHBnUjF6RUVkdDhDbXdnSG4zZnZIUmY3X0dhb2pJMDNNS3g5aW00V296dUJSNGdZclAyZWh3NHdyTmlXUE4xMERxZmJHZktWWWFQbUFsOF9SZjdkM0ZvRk45THg4YTNGTFNjNUhDbWU2UUZsd2ljb3Z5a01EWXBaVUJrVTFteE5IMm5lX2lfd29HaUhSVkJSZVRvNGhwN3N3Q1gwYXppOG50VDV1a09yVE1zOXZpdWt3N2hQOU5PNmxzUWVma3dxeHNZbEh0eDVnTFRjNkFOLVc2MFpaWWxnd2tJbmQ3Ty14VTdfNTBmNmtXM01QclBqSVB1Y1pGdXRIVGZRUDdB?oc=5",
+      "published": "Sun, 29 Nov 2026 12:13:30 GMT",
+      "source": "الجزيرة نت",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"لقاء البيت\" يناقش اضطراب ADHD في ندوة بعنوان \"ما وراء التشتت\" - الهيئة الوطنية للإعلام",
+      "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOZHpyLWRkZWdURFkzdHNkNnhBOTc2OWVPeDRDYURKTHlZb1p3WVpERVlnYTI4NE9tMmZBaEFYUWY5QUdQTmVsMkozRWluRmlsMjUwVEp4YTdIVDJaQTZQUzNLa2tXX3lLaFhXMDNSekQ5SmVrUHVNTnpjMWMtZ0xOdmJrci10RElVV193bHhJYnRtRWRlSEEzZHViX2FwLTV1WjRWNXgza2NlWDFLUnFDUldlYjR1d3d1ekRtdlF3ejR5Nk96MFI2eE8xMzVWRnVmbml1TGNGX1EwQ3dsM1lERUU4WG5IcEhIcWdERlo5d0RXSzRfTVlKZlhiRlhVaVlMMEFXNnVRakIxczdFdzRjWkVub0pjTVRYOUZRNjRVOW8tVlo5NG9feHJYdTM4SXdpYWRwcHNicUJVT0pXc0FqbDZ0M3ZfOGJXWDNnWkpiVmZTYXZkLVdCNkpWZWR4bEx1QWVxODZ6TU9yNXFIOFlFMzZUWjRPV3lrb3ZsWldSdVpWc0VOTGh5U2p1T1NyOFM3XzN5VDRubm82QTl3SkE5MWpsZVVzSEVsNS1lOV9OSXFTZ04yd0tBUHY0U1REdUtoYzFBWGJVRlpZNVFKdnRhdTZJeWxlUDJNc1p4OQ?oc=5",
+      "published": "Wed, 02 Dec 2026 08:23:00 GMT",
+      "source": "الهيئة الوطنية للإعلام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "قرار هام من نقابة الإعلاميين بعد التحقيق مع لقاء سويدان وتقنين أوضاعها - المصري اليوم",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02eTlYOEFTMzM2T0xDVVl1NDROdWVEQ3NMRjFUaGlxeHE5WFJLelp5S3VQQjZRejdqUUo3aUlVdDhxTVlJa3FpRlJuTlJyUGVXYjgzc1JtYWd4dGpxV0kw?oc=5",
+      "published": "Tue, 01 Dec 2026 19:15:00 GMT",
+      "source": "المصري اليوم",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "زيارة كيم إلى الصين.. ماذا تريد بكين من حليفها الكوري قبل لقاء ترامب؟ - Elaph",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ieWFzX2c0cFJwTUlEa0VzTlpuem5Ic2pCM3VmTEh4Rlc4amJyejNzT1FmWTBWZXRfREpYZlNZVmdKc2J1UHl2eDlrV0wwZk1Mcm1nSUs4SjZvVEk?oc=5",
+      "published": "Wed, 02 Dec 2026 14:00:00 GMT",
+      "source": "Elaph",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لقاء يبحث في كتابة التاريخ الوطني - Hespress - هسبريس جريدة إلكترونية مغربية",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOa0VZdUdLaS1CTnVFTFM4TzBMLWVxU3V5R3RYT2JTR1hQYzlvcHlZd1NlTW1Lc1VhS01iN1hsVXdJU3pXWE9WbTVzMHpsWEgxU1BNdDBaR0t3RUYzQ2tuZ1BVeXF3bzBBT1daX19LX2tXNGJvVnZnT25xUGoybzI1M0Q5UkQzOWIyWDRPWjBuX283ZlhkNVM1blc1V3otdy1uaFlha3N6ZzBsN0ZMckU5YzJGT1FuWmdlclFqQWZlQ0kxV1I1SF9XMS14cjk0V1BSN01hWW5KMVNpVHg3YjNuNXBUMU12d3BUUHZ2QUdXUVZHSFlqZHlHSTN0N2N2T1B0TG16NFVCVW5RMHNsdktzRmg5TFNNM0VBNnFxa1dWbHBuNWJ3VXpHWUUwMHoxRFVsRTY0eGRn?oc=5",
+      "published": "Thu, 03 Dec 2026 05:35:56 GMT",
+      "source": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "Elle transmet sa passion pour le français aux demandeurs d'asile - AirZen Radio",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3EyWlJFbC1BMGV5OF94OVZOd0sxSGxXN2FBbHkycG8wS3MyLWVfNDRubnE3UHpwODZ3Sm90WFRRbDFDek5rVVBvdVlycjNETGRtRGtKeWNzcmtoZkFycWlwXzNIZ0JsQmlMWWVwaFg3eEFzbE9FRGozU3ZnWDlWZkRxQWZjenFvaFZ1M3dmZw?oc=5",
+      "published": "Mon, 16 Jan 2023 08:00:00 GMT",
+      "source": "AirZen Radio",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Liqaa entre Naïssam Jalal et Hazem Shaheen - Institut du monde arabe",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0prYnZOT0ZpNW90dmtBWmZSb2ZYRG5HdE42ZjRKVlRjdDVzMm1fdmp3Ri1hMFk1dFA3cGtBb1RJTU9IODRnMjhNYlVkSk0wLUtMNUFMV3dzdTI5aFhiTE1tWnV2eGhQSzJ3NnhwWVZhdTdLR3FLdXpQZUFpM3ZacDBtSHBjUm8xdjE4NDNxNU0?oc=5",
+      "published": "Sun, 08 Dec 2024 12:48:37 GMT",
+      "source": "Institut du monde arabe",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Liqaa Marooki, musicienne irakienne, en concert à l’église de Locquénolé ce samedi 20 avril - Le Télégramme",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX2lBSmdta0x4NjhMcmRwejJ2RllQQjR1bzZmRHYwY1NSZlczRDJoRWRyaVBBUVZfd05zVnZsSHV0QzhiYlhOWnEtYWJxUllpNnIwYXBwYmVFV01yaG9CX3dGaDUzQnh4OHpZcWEzQjRsSGNMekVSLWZGdUJ4SlNjaEt2elZhSE10T0VOWHVmcE9TZnNkLXptSzRFbVVsOTBDZjlGX2FndjFhbUlXTWdzRUtyN01hRTBYVWZENHUzSGtTR0Vka1JoazhFOVFlZGRnWmY5X2ZYV2ZIcEQ2ZkU1OXExN3N2V2NaSmp3?oc=5",
+      "published": "Thu, 18 Apr 2024 07:00:00 GMT",
+      "source": "Le Télégramme",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Dwight Bush : “Ila Liqaa” - Quid.ma",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMb292SnVvMDE0clJOUGNUSER5eGd5OUpWMVB2VTM5X1pwTk12QTRSUHlXdkVadlYwYjg3dFd5OXFPTXRxck5TSmt4UlA4LVVtaHp1RXFXb1ctOWxsYkxPVXpKcw?oc=5",
+      "published": "Mon, 02 Jan 2017 08:00:00 GMT",
+      "source": "Quid.ma",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Médias : La mémoire sélective des nostalgiques de Bourguiba (1) - Nawaat",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZWliRzI5OThfRGxTREpOeGlpRnN1dldmZFFtQ3QyWTk3TFRCMTNUOHlxU1hfeEdKSWRhbFdkd1FzSi1SSl9IUTQwVmNuWjdvM3JnOUlQcWcxWlRnZUdvNmplMml5Mkx6cTBZRk43dFlWa3g5eTUxTDNjdTlBcXNSamx2d3NBNm8wRXhlR2hoZGVPZmlY?oc=5",
+      "published": "Fri, 17 Apr 2015 07:00:00 GMT",
+      "source": "Nawaat",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Médias : La mémoire sélective des nostalgiques de Bourguiba (2) - Nawaat",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNFl2U1IwYzJxakpmVElYa0ZQSjZDWDItX3IwTUNyNUcxNV93QzVKc2xOWG5vNzR2OEcySVhrOGlWemxMNVY3cTRBX3lCSnAtUWdjQ0tWZGNOVmw2dnN3WUhXX1oxVjdEdkw5dUYyZ1ZVNzNuYktqbzZ0RjY2d3dUR0xaY1NTVWNaLW5uUUZ4WnduMXRf?oc=5",
+      "published": "Fri, 24 Apr 2015 07:00:00 GMT",
+      "source": "Nawaat",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Troisième édition de la rencontre avec le peuple : Quoi de neuf ? - Cridem",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wNXJ0eFBKdW5zaXhVZ2lsT1o3NEhWeGNicjdUcDdKSXE0c3U3Rm0xeWdzdlRfcjgtaGhBV01xdDI5NE1uYXFIUHBUZWlFV0pLdUs3QzR4SkJ4TjVO?oc=5",
+      "published": "Thu, 01 Aug 2013 07:00:00 GMT",
+      "source": "Cridem",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    },
+    {
+      "title": "Quand le marabout démarche le griot. - Cridem",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yR1c0SUF4MnRoNE1MVXVKNGpEMjY2TkphVWpXaFd2U0VpdGxUSDFXd2dtTFFubEZmZHY5QU5iOXlQT1ZXbzFVSHV2LXB3WnlETTF5cU40cw?oc=5",
+      "published": "Thu, 16 Feb 2012 08:00:00 GMT",
+      "source": "Cridem",
+      "query": "LIQAA",
+      "lang": "fr-FR"
+    }
+  ],
+  "new": [
+    {
+      "title": "Algeria Restructures Public Agencies to Strengthen Digital Capabilities - We are Tech",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMUtMWE43T1RjUWtGYlVJMi10SHVXc1BCMXpHdENlNUd4a29pRkF2VkhrS2xXN3Z6dnZZSGUxLUl6MDh4WUg5QlRRVThyOXlHVFNkcTNlaWZReE9Qc18tcWhtUEt3ZGhBc29MMHU3a0dXdlAwTWc4VDMxcHZNa2djU3oxVHljMHRpejhaNGdQYmd2enFfejBqLXB4UmpjeDZRN01kS0xjeXFWMUZuRUFQRzUwNnFsSk1vb0xRRWpn?oc=5",
+      "published": "Tue, 01 Dec 2026 14:59:28 GMT",
+      "source": "We are Tech",
+      "query": "Algeria Certify",
+      "lang": "en-US"
+    },
+    {
+      "title": "تفاصيل لقاء أفريقية النواب مع وزير الخارجية.. الجبلي: أفريقيا عمق استراتيجي لمصر - برلمانى",
+      "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxNek9QMHd4OWNmZlpITnVmVVlySTRHYjNCdHc0OWZqRldZVVYwakJVZ3lGYWlfN25GbHBsX0FTaEFKcFRtSTBkdmJDX2t1dHEyYTJhX0xLVW9MTHFnc1dtMzJ3dmJWVlZjcEJ4V2o2dHRBbXY5cHdYY1RKYWMtdGM3WTNNNkU2bjd2NFFLUzYxRHFGb1MwXzRzbHBnYjFKQWRWX3lGczc2ejFoSF9MR3pWcmwxVlpVUUNNWVJLbVJ6Vm5vVW5zekNwTnJMaHc0djFxQ1JwdEpVMGw5NFR2b0lKTURfelFTd29zaS0tc2RLSWVFUEpDYktEOVA2WVdoUnRwY0EwY1NkLVJJdy1QdG5yZ0J1dnBhZ2RweXRXcF9tMmpyT3BuQjVMV3VmYktEdk43VEMwRlFCdmc2alJzdzVIUFdiVmp1cXhyZzlzUnNVTDhPZ1BhQUZxRlpkR0Z1ZHhBbFJpVzA5b05kcE5fT2lsNGxSek9yb3VzbVJ0ZVp5WTg2WEVrLUVtd3Z5R1dwRTNPcGFYUUpLdTM3SkZUbk9QaTE0TGNkQmRaS200S1ZvVGRnemJrYUFZNGdyWVlUcXROUGJXNnRULUNza1JoY3F3QXR1bVZIekxvUFNMekxSdEJQaXN1NU05cTRxa0tGRWVLZ2dUQmloZ0pzb21JYVRVdVg0X3o?oc=5",
+      "published": "Thu, 03 Dec 2026 10:00:00 GMT",
+      "source": "برلمانى",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "سفيرة مصر بالكاميرون تعقد لقاء مع الجالية المصرية| صور - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JV0JrdFFlQjdYOXFkNFQ2d19icXpNWlE4OFU5Q3VsUzkzSGMySVdKUnRaUHFFN0h5alE5cl92NThPMmkxV3dUYV9tVTh6b2p4LUtGb2tR?oc=5",
+      "published": "Wed, 02 Dec 2026 19:43:00 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لقاء موسع في تعز يستعرض الانتهاكات الحوثية ويناقش آليات رصدها وتوثيقها - https://www.sabanew.net/",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HWV9CVXdrRHFacE1DMWVzZldhRHBpMU5MZ3lpSElaWTB5OHZQTXBYMWRaT0ZxSC1BbTJ2SlVEdnExT2tJNmRpT01JdUhnVmJX?oc=5",
+      "published": "Thu, 03 Dec 2026 13:55:14 GMT",
+      "source": "https://www.sabanew.net/",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "مورينيو: حكم لقاء سوسيداد مذهل.. وهناك أمر مريب للغاية في تقنية الفيديو - Kooora",
+      "link": "https://news.google.com/rss/articles/CBMikgVBVV95cUxOS1hCYWNKcHpIZGRCOU5Nc283bGdkMWJfU2hCWUNmeGI2cUFuWTVWVG5QWUl1LUwtVmlyNldYeGNEQWVaRkRTY0djSVVZTVg0b19UNWdyX1FvUDlDVG5HNDNSR3ZtZzlvYnE2UXBwSHplT3lJdGV2Vzl5T1FjVzBZRklhNktLNHJYdHp6dG5VYUJLc01pMVRQa0VCUzNNQmZoOWNkUTNTVFE3NG56YmRFeURXbjhncUxRTTZfSERiNWt4dkRfamRsYlpfVmpORzh3NXlZY1UycHlkVGl1Rk91WTFvZE16b2tQSzdhcmZKV3owdlR6bW84ejBLZVAzaVI0a0NjZTNFSUlUSm1KU1Mtbk9BNE9hbFFaN0tYN0lGVGxQSUVHOGFsTU1OV2FvaFlHbzNNVkNTN2VLci1yT09uNlA2ZThpc1NQQm9XOE9MSVZueEVjQ25IVDRteEVqWmJhd01BWjUydVBaMXJaWGREeVVFU0dxVFNGMWxDSno2RlFkV2JYcWpIODJRN3Fxb2xOY0lBMkNkcmdGb0tEYkJSUXZNREt4Nkp6Tk9vTEVmYXd4RVhhY1FOeVg5RUVkLUtwRTJpRUxPVlNLbWZRbWlwSGZ1NWRFUjBmSHZSLVRxUGV3RktOTWR4Ym1PZU5POWZxQ1piTnlXY082Z05JenlJN2Z0eUpWUGM4RDBuWUZiaWlIY24yeS03VmhaaVFEdUlrX19uTWVKRE8wT3dSVlVJX3FvX0lMX1RfYlRPZUV0dDlvTXZyTDg4ZGFKVGFxXzJTSUlEM2QzZ01xYVdUd3hzVEZheHkwbnRHLV9KMFVzdmJHYzFWUnJENUV6SFJLWmdQaEZfVWxvMTE2OWpDU2hlLW1R?oc=5",
+      "published": "Thu, 03 Dec 2026 00:02:38 GMT",
+      "source": "Kooora",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "الشثري في «لقاء الـ25» .. تصحيح المخالفات يرفع التزام الشركات - الاقتصادية",
+      "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOaVlGbGJWWUFPSFI0NC1rUTJKQm5HNlpvNi1VZElYVGE4dlJqOGZiNjVjT2VDQk5POElXWTUwcjdReHB2VEcxQ0JPaWRVWUxmbGE2VkNnNy1aVFBQZ0dsal9oMEFmZkRoRGdWTWdySDI1MkJZeWhJcThLR2k4TEhlUGwwa1A2X295VENRS2ZSdnE3YmtJaGxXSnVFb0hVTjNJRWc0bm0yUzFPbXN6aTY4U1J0azFXUkRpSWlnVHpRODZpLXJYMGl4OW9GaEZqNWZjME5uWnFod05lU2dyUTM1aG5FYVJDZ0xuMHkwN0h2dUwweWtEWERib3YwdDFZNnk0SWxWRGtUSTlfUmQ3SnhueWxSQXJ6UTdJVWFTdHN4b1J3YWRKYTl6M1VXZzBiTmFRSEtUUGxXZTB6Nkk2ZHMyeVJpUFQyNzNzbEcweTdTVl8xd1E4c3RhTXJ2elZGRXM3RVlsTExHQ0FCeHRiTzM1emo2MVRBbHM4UXFXYjQ5amlxZWN3WjhGd2RHSkdnckc5Q21WdXQwSElWUEIzajdyUG95bnpqRGViaE5hM0dQSVZDZWxLZjVMSjV1RmlRSE1jRjFweGRCdTVnYTQ3SzJSSHBjcWF4eEZOcnVQLW9PZkwyN2RBQlRORVRnRVBXcTJx?oc=5",
+      "published": "Thu, 03 Dec 2026 06:08:15 GMT",
+      "source": "الاقتصادية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"طعام المقصورة لذيذ\".. بيلينغهام يفاجئ مورينيو أثناء لقاء تلفزيوني (فيديو) - إرم نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxMWRkWW83bGs4VlhHenRKekxoYTBJTXJQblN0UUZBY1JJdHltYmR2QjEwRkh0RWJZLWoyQl96UWd5RVNCdjZXdHNLcFpPMmZT?oc=5",
+      "published": "Thu, 03 Dec 2026 06:29:47 GMT",
+      "source": "إرم نيوز",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "بعد لقاء ترامب بمجلس السلام.. كوشنر: حان وقت تنفيذ خطة غزة - قناة النيل للأخبار",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcUo3NV9TTW01UjhsZXJSa01PbWFhWkhzemVOMFFKcVh3MlJSX24xSzF1WllOdXY0X1VHMmJqSE9KaGxFTVV2TENSTTlfMmVSa2NpZEdtR2ZjdlNpRmlOeHE2VVU2UjZpUV9INjhyUXJwdi1uMEd3MXpmSTVYXzFLeTNGdmx0eHpVQnV2NVAwSzJmYjhLakZKQ2tQQ3I5ajNCUkx3NHVCYUNDWEIwa1NiRXQ0YTdBSnJKVkRuQm9SaXMxenF5Q3l4S29hdms5VjhEMWItbEhFOWxGMGhIV0RyMTZmRl8xWS13WmlxdDdLUS1VVEc4OURqeHRYVzM3bXVsRVF3UlAzd01NZlE0S1VmOUJENGxjZFBWaGZXVjFNMlBYdEdLd0lIZ2xJaVViVk03VFZ6SURMbw?oc=5",
+      "published": "Tue, 01 Dec 2026 06:29:14 GMT",
+      "source": "قناة النيل للأخبار",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لقاء الثلاثة الكبار فى «شينزين».. وقراءة مستقبلية - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNaUhySVByQVJ3eXNodkxsbjRKQ1JfNF9STXBDNlRpOWtialZMZi1WZmFXVU1tbTE5TlIyVTdTQ2NOMVBfaUV4VjhoaFlWV1IxNE9BbGd4SE9JUUc5UWtBaHVhUUwyamd6aVFBakFrZmNhNTVxZElGbGstWjAxR0FwVGFLVmljR0t6US13d0h6dzhEZ1Ftb2tubmJFMWdVNDNxMUNiMm5uS2pFZWtkNno3Q3dUNTZwaEFMQnRmdVprRkZLT3lVSFIwTjF2ZndiZmIwaUJfRXpwNDNSX25UQklTZjNmZ2VrdHBNTTRJSG10QmVNU2ZWbWN2VWRreFhWUnpPVnREMjJUOGwwUlpydndXZ1JWSGFQRjhVNC1IU0dzbHN4SmJCYlZmbU9EZFllai1RMm5Va25wa0s1OEV6T201bWZaMElnTW9PLUdlREVETUFXMl8zekNpMmRyaGdIZ3FSNzBNZm1ETEQxMHVjSkFSaGoyZHVmbzIwZlhTV3Q4eGw0MjBnRzVVVUk4QWJkTXZDNm1XbTlya2dUQnk1QXFkOG5UUDVid0NBNTRuTFY4UWRqY3M4bDJDVWNuQ0pnTFV2M045VGpudzUxa003ZGliNjNHUHd6Q1JJVjdMWldoby14ejgxWTBSeGcyd05oZVktcEVJeFJITWt6VVVIdndUY3FEd24wOGlXNGNLRDFR?oc=5",
+      "published": "Wed, 02 Dec 2026 21:58:18 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "\"التعاون الخليجي\" يدين لقاء بيروت المسيء إلى البحرين - العربية",
+      "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOeE9CVTZYSHpyNUdGRFZUTWJWcHFtUHp3TzRtWTBNWldtSnhXem5RZmZ0U1d5clN2SE56Rkc2WVU5dTBNRm1UZHlhbHlOQzZ1ajJPOXd4MWpPcUJwWF8wbXNfalFrRVZ0eEU0aGp5RVhXeTRNWm5TVHV2OGlqdzJNSnI3SlhIS0RHajBUWEdLbktPLTBPM21NcEkwNmRaSlVlN2RwNzRKM295VmVrNV9sVjNlMDBsd091ZUpzRWI2QXNERXNVSnp5S0gwdVdRazE5alBCYUl2WDV5ek15SkxGanlZanRQWEY5SUprR1hqZWdzNFgydmw4X1c3ZTZ4MjJEV2N0NVFDek9heFdkSGxoTnhXdlk5LTdYLWcyak5hMThJR296NUJ0QnRsWTROXzYwaVNuS2pDRU5DMUhUWldnTDdPbVdRWkRtMjVyZHh6bHA0TFFRS3ZkdWtSMEJTdVdWNDhqZnF2aTdmRHNpaXpBLW0yNTJ6RFdlaERoVzNqV05NcDdldlZGWWZ3cGdHazA5TTNxeWd2aFlKSThBdjlLWnBuSDhFdU1QV0kyRURsd3c2WmRZNmJ1clBKVk9RY0lrRDBjcGxBOFg1Z9IBzwNBVV95cUxPLWg5TUdRb3p6eUVGWFpQbFp1bFpoTHZOQzdndU9JaEFQSkE3RlZXM2EteWtZRUtWaVFVdWprUjg3a0FoWUZJM2ZlN2lZWXdEX2ZWTWFISjdZLTNQdmFod0cxaEc0VEh6LXZac0VhUTRITUJkdW1xdVBtWEFxcUlnWHc3V1otaTB4eW9kREhaSWtUX0lyODh0bnBjaXZUZGl2YUFYYTJ5V09iNWRJMnZwOHZqQi0tTVV0Um9jTkd3am5Ya3l2cGZtck9zRHVBczktYmltQm5ZUFNUeVBOSjNDdFpiUDZfeXNNR1NtdUdidF9aR0IxQkhja0tQd1FEdGNFWkFsbk9iS1FycXkweGxJampCdWtpRWs2YzY1SDFzZlNzX1hwVVd1dnVFMjBxMkd3b1BrdWtBWWJod21XU25OdUVFS1hSZUJQS2dscUxBMUNlUzYwQm9WNmtTbWtoT3A0TU82Z0pJX0ZkRndqOU4tZGxZbTdhQUYzSzdwSzVlRFdXSmtYY1h5Mi1pSHMycWR4aW9nSVNxcTR1ZVNiMlhHMS16ZlpzQVA0Y1dQU3k5a2w3TE1JZUJmV2RhS1FvREhTeEdCcW5hS3hBVUF3a2RV?oc=5",
+      "published": "Sun, 29 Nov 2026 15:42:00 GMT",
+      "source": "العربية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "جامعة القاهرة تنظم لقاء مفتوحا بين رئيسها والطلاب اليوم بقاعة الاحتفالات الكبرى - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5lR0tVTFB4UWhybGxIZWx2dGtsSHFwV2lGMkxMd1ZzSU9jVWlOaXpTajJCMDBIYWk4NkVNVlhkYWdub1nSAYAEQVVfeXFMTlJMUF80RzR4d09xYkhfQ1YxeFd1dWNKbF9KbjUxLXRpMDdRZVZWR0Z0VS1PRWhuU01wR2hFR3VtcW9LVEd4a0NoQW54WExUUTdrektYcGlwM29xbFY4S1d1SE1WZGh5X1FZWFhGcS1fNEYyb0plcmtYYXZtb1hzRzdzNVFXNVZ3eHJoSXkyZHdWZ1hHcGNqUHV0akVxMXg0Ymk4QzRkZzdmOEhXaWhiVGxFblIxbEoxOUlhakM3aWtnQ09zaFZkOEFsWXlkWEppSlNFaEdtaGV2SjJHZmYweHNMeWhYOGM2X083aVN1X0R3LXMwY3d2ZnQzUTFjZEVTd0RJUk1yRjFwVjRlUWFtTWUyb1loUk1ORjduMDloLUQ4UEUzM1A0S1pJYTZLdk1NUFR1Ri1CbGMzYjBmVW9OcDBDX1ZZZGdBcmhoTkx1QmJWajZybm1ZQ3BMcUtwTG51V0NwVXFpYklqLWt1S19hNWcwcHE4eTNUVHdoYWJ1MzRnc0ZRWk83UFYyc3lJVG1qUkpzRlJpM3ZaZTJ2OS1IS1FTNUdqc0xxWUpLUk8ybklUaEY3Vk5hRFpLdGxmX0ZRWDFJNUVmS1JGeGRHT0xDWGRfbDZTbmI2a2R3MXM5TEo3VUJsVW14SVg5Unl0U1dpOWtOa1hzOWVyS1pLQ0FPVDA?oc=5",
+      "published": "Wed, 02 Dec 2026 04:00:00 GMT",
+      "source": "اليوم السابع",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "​إثر غضب مغربي عارم.. قناة الأهلي المصري تعتذر عن \"كارثة\" لقاء مدرب الرجاء - إرم نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ec3BLOVI3OEk3c2VrSmF3RUpPSW1ZdmxIbGF1TG51M1NVd1NwRE8yRk5OcjI4SkZocVRiY1BIYXNkNnVGXzQwOHkzTnM4cUI1?oc=5",
+      "published": "Wed, 02 Dec 2026 23:07:50 GMT",
+      "source": "إرم نيوز",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "طبيب بيراميدز يكشف إصابة حامد حمدان وخالد عوض عقب لقاء مودرن بكأس عاصمة مصر - اليوم السابع",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPVnRTZk5yV2dKdXdDbmNwV2lYOEQ1cWNqNjg1SnY4RTFWYzBDZFN2UW9mckFSZjFReXhvRUozbmx0U3AxT3pNZDg4clJKYjVkb29YTTMxOUNCQzEtd3h6N2pabC1rVUFBbzREdFRxeU14SWFpZ0VDZm03czBqTU9uSTJGa2oycDNfbENVNU9PZHU5MTFsc1JQMld3YThOTDFRZzluUkFtUEo5V21STGlEdGZrSXRxUk1NY0FYX1ZIOUdPLTlQSkNOSGg2d0JqdGRoYzdlT1gteVFnS3ctX2tCdnQ5Q3JWcEFYY0VxYWJIRl9ISDYtNUFYZzhyRG1pTjl0M0p3LVRQOXhaRDQwRi1OSjRsc2NUT25melRPcTQ2MmJELW9GWEFQVVF0UlpPem1Ua0VSY0tHeDB3M3NTbnF3c1EyVnptZWZXMUJKRG9DajY3QWRiaFpRTFdwcVN6eEtEZGVRb2dnMXdIZDhZNnlfWVNyZHJaeHI2R1c0bm1nN2xjZWlNX0tiN0hUMTRKbUJodlcxU3kyMGtnNi1CV1JDM0J2dlpNdFZhX0wtRHAzZ2JWb0VtU1R1anQxZ1JoMmFxRTdaUVZ2Q3VSaXZPckHSAcgDQVVfeXFMUG9EZ3pqcF9Tc2UzOVExdFBOYkt2MmFTWHFwTmtuQnRnUWpKMjJvcFRsLVVkWW5Ha0FLekRJT01pdmxNRy16Z0w4UVpLZlEweFhtSjM5ajJkZ0NjTTBFNno3cGJfaGZ2UVM4U21KSDV0VWZPSXVLWEhuOWIyeTVpLUdWMUNIWFNjdmxFN2dONld3MTBDdGNUdWZHV3YxSU1zRUoyaGxJTl9TQk9wRHJGazdaN2l5RC0wWWlMQWRMQlZmcUVyaVJnYzlrUXl2OGszU0F0SUUxbjlOM0paU2ZoVHRUYjNaa0hmY1VWckVSOTU5cDlZMUd5dmFCbkE0WHVSS29FeW9wTy1CQlpUUXpkOTJRYUl3ZWtxTndoeHM2TGZ4RHI5SUduelliR3ZucXFfemsxZ1RKVHViRkgwTDBjSmpTQTlsZjhWZUo1WnhpbVJ5NUp6dVg2RDFfX3d0Y2pUUXVISXBmc21EM3Q4TzJLRVd4TjVNYnNtMlBUcTFDSjdJSGV4dTM3WFQtbWdYN2Rzal9pUnpkUGhLSEFUX2k5bGR3RHVzM3c4WDJXMk5rZUV2QXNiemdRVkZQSHVMbW15dkRDek95TDNN?oc=5",
+      "published": "Tue, 01 Dec 2026 20:21:00 GMT",
+      "source": "اليوم السابع",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لجنة الاستئناف تحسم مصير بيلينجهام من لقاء سوسيداد - بوابة الأهرام",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jUlNyeEFyWXRSc1hpbVB2VnZtcHItcmpmVk40UUN2Q2Zaa05iV0ZLMmJYZ1RTV3EzNzhZVEJocmpBRjVSNWZSUHdkMndnSG1Nc3pXT1VB?oc=5",
+      "published": "Wed, 02 Dec 2026 13:56:00 GMT",
+      "source": "بوابة الأهرام",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "زيارة كيم إلى الصين.. ماذا تريد بكين من حليفها الكوري قبل لقاء ترامب؟ - Elaph",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ieWFzX2c0cFJwTUlEa0VzTlpuem5Ic2pCM3VmTEh4Rlc4amJyejNzT1FmWTBWZXRfREpYZlNZVmdKc2J1UHl2eDlrV0wwZk1Mcm1nSUs4SjZvVEk?oc=5",
+      "published": "Wed, 02 Dec 2026 14:00:00 GMT",
+      "source": "Elaph",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    },
+    {
+      "title": "لقاء يبحث في كتابة التاريخ الوطني - Hespress - هسبريس جريدة إلكترونية مغربية",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOa0VZdUdLaS1CTnVFTFM4TzBMLWVxU3V5R3RYT2JTR1hQYzlvcHlZd1NlTW1Lc1VhS01iN1hsVXdJU3pXWE9WbTVzMHpsWEgxU1BNdDBaR0t3RUYzQ2tuZ1BVeXF3bzBBT1daX19LX2tXNGJvVnZnT25xUGoybzI1M0Q5UkQzOWIyWDRPWjBuX283ZlhkNVM1blc1V3otdy1uaFlha3N6ZzBsN0ZMckU5YzJGT1FuWmdlclFqQWZlQ0kxV1I1SF9XMS14cjk0V1BSN01hWW5KMVNpVHg3YjNuNXBUMU12d3BUUHZ2QUdXUVZHSFlqZHlHSTN0N2N2T1B0TG16NFVCVW5RMHNsdktzRmg5TFNNM0VBNnFxa1dWbHBuNWJ3VXpHWUUwMHoxRFVsRTY0eGRn?oc=5",
+      "published": "Thu, 03 Dec 2026 05:35:56 GMT",
+      "source": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "query": "LIQAA",
+      "lang": "ar-DZ"
+    }
+  ]
+}
