@@ -1,45 +1,45 @@
 {
-  "scanned_at": "2026-12-08T02:42:09.773606Z",
+  "scanned_at": "2026-12-08T23:51:05.467033Z",
   "summary": {
     "total_packages": 7,
-    "downloads_yesterday": 1,
-    "downloads_last_30d": 177
+    "downloads_yesterday": 11,
+    "downloads_last_30d": 182
   },
   "packages": [
     {
       "name": "@mystoq/seo-toolkit",
-      "downloads_yesterday": 1,
-      "downloads_last_30d": 49
+      "downloads_yesterday": 3,
+      "downloads_last_30d": 51
     },
     {
       "name": "@mystoq/sdk",
-      "downloads_yesterday": 0,
-      "downloads_last_30d": 21
-    },
-    {
-      "name": "@mystoq/react",
-      "downloads_yesterday": 0,
-      "downloads_last_30d": 16
-    },
-    {
-      "name": "@mystoq/mcp-server",
-      "downloads_yesterday": 0,
-      "downloads_last_30d": 29
-    },
-    {
-      "name": "@mystoq/yalidine-bridge",
-      "downloads_yesterday": 0,
+      "downloads_yesterday": 1,
       "downloads_last_30d": 22
     },
     {
+      "name": "@mystoq/react",
+      "downloads_yesterday": 1,
+      "downloads_last_30d": 17
+    },
+    {
+      "name": "@mystoq/mcp-server",
+      "downloads_yesterday": 2,
+      "downloads_last_30d": 28
+    },
+    {
+      "name": "@mystoq/yalidine-bridge",
+      "downloads_yesterday": 1,
+      "downloads_last_30d": 23
+    },
+    {
       "name": "@mystoq/maystro-bridge",
-      "downloads_yesterday": 0,
-      "downloads_last_30d": 21
+      "downloads_yesterday": 1,
+      "downloads_last_30d": 20
     },
     {
       "name": "@mystoq/whatsapp-bridge",
-      "downloads_yesterday": 0,
-      "downloads_last_30d": 19
+      "downloads_yesterday": 2,
+      "downloads_last_30d": 21
     }
   ]
 }
