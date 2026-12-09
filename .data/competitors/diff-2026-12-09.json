@@ -1,0 +1,57 @@
+{
+  "scanned_at": "2026-12-09T22:06:12.790490Z",
+  "total_new": 7,
+  "total_seen": 3095,
+  "by_competitor": [
+    {
+      "name": "youcan",
+      "sitemap": "https://youcan.shop/sitemap.xml",
+      "count": 621,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "shopify",
+      "sitemap": "https://www.shopify.com/sitemap.xml",
+      "count": 528,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "accredible",
+      "sitemap": "https://www.accredible.com/sitemap.xml",
+      "count": 641,
+      "new": [
+        "https://www.accredible.com/blog/2026-the-year-your-credentials-kept-working",
+        "https://www.accredible.com/blog/accredibles-2026-year-in-review",
+        "https://www.accredible.com/blog/how-they-won-2026-certified-impact-award-winners",
+        "https://www.accredible.com/blog/the-proof-is-in-the-credentials-predictions-for-2027",
+        "https://www.accredible.com/customer-referral-program",
+        "https://www.accredible.com/newsroom/accredible-unveils-certified-impact-awards-2026-winners",
+        "https://www.accredible.com/the-proof-is-in-the-credentials-16-predictions-for-2027"
+      ],
+      "removed": []
+    },
+    {
+      "name": "credly",
+      "sitemap": "https://info.credly.com/sitemap.xml",
+      "count": 90,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "daily",
+      "sitemap": "https://www.daily.co/sitemap.xml",
+      "count": 1215,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "agora",
+      "sitemap": "https://www.agora.io/en/sitemap.xml",
+      "count": 0,
+      "new": [],
+      "removed": []
+    }
+  ]
+}
