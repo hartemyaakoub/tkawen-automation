@@ -1,0 +1,55 @@
+{
+  "scanned_at": "2026-12-10T23:45:17.215463Z",
+  "total_new": 2,
+  "total_seen": 3096,
+  "by_competitor": [
+    {
+      "name": "youcan",
+      "sitemap": "https://youcan.shop/sitemap.xml",
+      "count": 622,
+      "new": [
+        "https://youcan.shop/en/help/due-amount"
+      ],
+      "removed": []
+    },
+    {
+      "name": "shopify",
+      "sitemap": "https://www.shopify.com/sitemap.xml",
+      "count": 527,
+      "new": [],
+      "removed": [
+        "https://www.shopify.com/editions/webinar/summer2024"
+      ]
+    },
+    {
+      "name": "accredible",
+      "sitemap": "https://www.accredible.com/sitemap.xml",
+      "count": 642,
+      "new": [
+        "https://www.accredible.com/newsletter/certified-insights-newsletter-issue-25"
+      ],
+      "removed": []
+    },
+    {
+      "name": "credly",
+      "sitemap": "https://info.credly.com/sitemap.xml",
+      "count": 90,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "daily",
+      "sitemap": "https://www.daily.co/sitemap.xml",
+      "count": 1215,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "agora",
+      "sitemap": "https://www.agora.io/en/sitemap.xml",
+      "count": 0,
+      "new": [],
+      "removed": []
+    }
+  ]
+}
