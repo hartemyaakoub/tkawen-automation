@@ -1,0 +1,68 @@
+{
+  "scanned_at": "2026-12-12T00:11:18.543217Z",
+  "total_new": 12,
+  "total_seen": 3104,
+  "by_competitor": [
+    {
+      "name": "youcan",
+      "sitemap": "https://youcan.shop/sitemap.xml",
+      "count": 631,
+      "new": [
+        "https://youcan.shop/ar/tools",
+        "https://youcan.shop/ar/tools/image-resizer",
+        "https://youcan.shop/ar/tools/profit-margin-calculator",
+        "https://youcan.shop/ar/tools/qr-code-generator",
+        "https://youcan.shop/en/tools",
+        "https://youcan.shop/en/tools/image-resizer",
+        "https://youcan.shop/en/tools/profit-margin-calculator",
+        "https://youcan.shop/en/tools/qr-code-generator",
+        "https://youcan.shop/fr/tools",
+        "https://youcan.shop/fr/tools/image-resizer",
+        "https://youcan.shop/fr/tools/profit-margin-calculator",
+        "https://youcan.shop/fr/tools/qr-code-generator"
+      ],
+      "removed": [
+        "https://youcan.shop/ar/help/maintenance",
+        "https://youcan.shop/en/help/maintenance",
+        "https://youcan.shop/fr/help/maintenance"
+      ]
+    },
+    {
+      "name": "shopify",
+      "sitemap": "https://www.shopify.com/sitemap.xml",
+      "count": 526,
+      "new": [],
+      "removed": [
+        "https://www.shopify.com/sidekick/new"
+      ]
+    },
+    {
+      "name": "accredible",
+      "sitemap": "https://www.accredible.com/sitemap.xml",
+      "count": 642,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "credly",
+      "sitemap": "https://info.credly.com/sitemap.xml",
+      "count": 90,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "daily",
+      "sitemap": "https://www.daily.co/sitemap.xml",
+      "count": 1215,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "agora",
+      "sitemap": "https://www.agora.io/en/sitemap.xml",
+      "count": 0,
+      "new": [],
+      "removed": []
+    }
+  ]
+}
