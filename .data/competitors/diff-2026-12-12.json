@@ -1,40 +1,25 @@
 {
-  "scanned_at": "2026-12-12T00:11:18.543217Z",
-  "total_new": 12,
-  "total_seen": 3104,
+  "scanned_at": "2026-12-12T22:55:12.575420Z",
+  "total_new": 3,
+  "total_seen": 3107,
   "by_competitor": [
     {
       "name": "youcan",
       "sitemap": "https://youcan.shop/sitemap.xml",
-      "count": 631,
+      "count": 634,
       "new": [
-        "https://youcan.shop/ar/tools",
-        "https://youcan.shop/ar/tools/image-resizer",
-        "https://youcan.shop/ar/tools/profit-margin-calculator",
-        "https://youcan.shop/ar/tools/qr-code-generator",
-        "https://youcan.shop/en/tools",
-        "https://youcan.shop/en/tools/image-resizer",
-        "https://youcan.shop/en/tools/profit-margin-calculator",
-        "https://youcan.shop/en/tools/qr-code-generator",
-        "https://youcan.shop/fr/tools",
-        "https://youcan.shop/fr/tools/image-resizer",
-        "https://youcan.shop/fr/tools/profit-margin-calculator",
-        "https://youcan.shop/fr/tools/qr-code-generator"
+        "https://youcan.shop/ar/tools/barcode-generator",
+        "https://youcan.shop/en/tools/barcode-generator",
+        "https://youcan.shop/fr/tools/barcode-generator"
       ],
-      "removed": [
-        "https://youcan.shop/ar/help/maintenance",
-        "https://youcan.shop/en/help/maintenance",
-        "https://youcan.shop/fr/help/maintenance"
-      ]
+      "removed": []
     },
     {
       "name": "shopify",
       "sitemap": "https://www.shopify.com/sitemap.xml",
       "count": 526,
       "new": [],
-      "removed": [
-        "https://www.shopify.com/sidekick/new"
-      ]
+      "removed": []
     },
     {
       "name": "accredible",
