@@ -1,0 +1,79 @@
+{
+  "scanned_at": "2026-12-15T00:50:53.372164Z",
+  "summary": {
+    "checked": 300,
+    "broken": 14
+  },
+  "broken_links": [
+    {
+      "url": "https://tkawen.com/formations/'+x.u+'",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://www.f6s.com/company/tkawen",
+      "code": 403,
+      "error": "Forbidden"
+    },
+    {
+      "url": "https://algeriacertify.com/massassign-center-1",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://tkawen.com/' + esc(safeUrl(w.url)) + '",
+      "code": null,
+      "error": "URL can't contain control characters. \"/' + esc(safeUrl(w.url)) + '\" (found at least ' ')"
+    },
+    {
+      "url": "https://algeriacertify.com/verified-center-is-verified",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://algeriacertify.com/recruiter/login",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://tkawen.com/'+esc(c.verify_url)+'",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://www.tiktok.com/@tkawen.online",
+      "code": 403,
+      "error": "Forbidden"
+    },
+    {
+      "url": "https://algeriacertify.com/ma-center-1",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://algeriacertify.com/ma-center",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://status.tkawen.com",
+      "code": 405,
+      "error": "Method Not Allowed"
+    },
+    {
+      "url": "https://algeriacertify.com/type-center-univ",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://www.crunchbase.com/organization/tkawen",
+      "code": 403,
+      "error": "Forbidden"
+    },
+    {
+      "url": "https://algeriacertify.com/plomberie-vip",
+      "code": 404,
+      "error": "Not Found"
+    }
+  ]
+}
