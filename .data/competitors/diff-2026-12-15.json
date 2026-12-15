@@ -1,0 +1,60 @@
+{
+  "scanned_at": "2026-12-15T03:12:43.387418Z",
+  "total_new": 0,
+  "total_seen": 3097,
+  "by_competitor": [
+    {
+      "name": "youcan",
+      "sitemap": "https://youcan.shop/sitemap.xml",
+      "count": 634,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "shopify",
+      "sitemap": "https://www.shopify.com/sitemap.xml",
+      "count": 516,
+      "new": [],
+      "removed": [
+        "https://www.shopify.com/emea-rec-for-agencies",
+        "https://www.shopify.com/ig25h1g02offerdetails",
+        "https://www.shopify.com/ig25h1g04offerdetails",
+        "https://www.shopify.com/ig25h1g1offerdetails",
+        "https://www.shopify.com/ig25h1g3offerdetails",
+        "https://www.shopify.com/ig25h1g5offerdetails",
+        "https://www.shopify.com/partners-devreferralofferdetails012025",
+        "https://www.shopify.com/q4offerdetails",
+        "https://www.shopify.com/recreferralofferdetails2026",
+        "https://www.shopify.com/wrec-for-agencies"
+      ]
+    },
+    {
+      "name": "accredible",
+      "sitemap": "https://www.accredible.com/sitemap.xml",
+      "count": 642,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "credly",
+      "sitemap": "https://info.credly.com/sitemap.xml",
+      "count": 90,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "daily",
+      "sitemap": "https://www.daily.co/sitemap.xml",
+      "count": 1215,
+      "new": [],
+      "removed": []
+    },
+    {
+      "name": "agora",
+      "sitemap": "https://www.agora.io/en/sitemap.xml",
+      "count": 0,
+      "new": [],
+      "removed": []
+    }
+  ]
+}
