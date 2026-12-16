@@ -1,7 +1,7 @@
 {
-  "scanned_at": "2026-12-16T02:48:28.303917Z",
+  "scanned_at": "2026-12-16T17:46:54.338210Z",
   "total_new": 1,
-  "total_seen": 3098,
+  "total_seen": 3097,
   "by_competitor": [
     {
       "name": "youcan",
@@ -13,9 +13,11 @@
     {
       "name": "shopify",
       "sitemap": "https://www.shopify.com/sitemap.xml",
-      "count": 516,
+      "count": 515,
       "new": [],
-      "removed": []
+      "removed": [
+        "https://www.shopify.com/paymentsplatformapplication"
+      ]
     },
     {
       "name": "accredible",
