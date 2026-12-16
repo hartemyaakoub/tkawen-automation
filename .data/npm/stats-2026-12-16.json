@@ -1,0 +1,45 @@
+{
+  "scanned_at": "2026-12-16T06:12:19.650321Z",
+  "summary": {
+    "total_packages": 7,
+    "downloads_yesterday": 31,
+    "downloads_last_30d": 238
+  },
+  "packages": [
+    {
+      "name": "@mystoq/seo-toolkit",
+      "downloads_yesterday": 3,
+      "downloads_last_30d": 59
+    },
+    {
+      "name": "@mystoq/sdk",
+      "downloads_yesterday": 7,
+      "downloads_last_30d": 33
+    },
+    {
+      "name": "@mystoq/react",
+      "downloads_yesterday": 4,
+      "downloads_last_30d": 27
+    },
+    {
+      "name": "@mystoq/mcp-server",
+      "downloads_yesterday": 6,
+      "downloads_last_30d": 32
+    },
+    {
+      "name": "@mystoq/yalidine-bridge",
+      "downloads_yesterday": 3,
+      "downloads_last_30d": 29
+    },
+    {
+      "name": "@mystoq/maystro-bridge",
+      "downloads_yesterday": 2,
+      "downloads_last_30d": 28
+    },
+    {
+      "name": "@mystoq/whatsapp-bridge",
+      "downloads_yesterday": 6,
+      "downloads_last_30d": 30
+    }
+  ]
+}
