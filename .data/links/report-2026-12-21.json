@@ -1,0 +1,64 @@
+{
+  "scanned_at": "2026-12-21T14:30:56.228392Z",
+  "summary": {
+    "checked": 300,
+    "broken": 11
+  },
+  "broken_links": [
+    {
+      "url": "https://www.crunchbase.com/organization/tkawen",
+      "code": 403,
+      "error": "Forbidden"
+    },
+    {
+      "url": "https://tkawen.com/formations/'+x.u+'",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://algeriacertify.com/aiCert.verify_url",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://algeriacertify.com/verified-center-baseline",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://algeriacertify.com/massassign-center-1",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://algeriacertify.com/result",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://www.tiktok.com/@tkawen.online",
+      "code": 403,
+      "error": "Forbidden"
+    },
+    {
+      "url": "https://algeriacertify.com/verified-center-is-verified",
+      "code": 404,
+      "error": "Not Found"
+    },
+    {
+      "url": "https://tkawen.com/' + esc(safeUrl(w.url)) + '",
+      "code": null,
+      "error": "URL can't contain control characters. \"/' + esc(safeUrl(w.url)) + '\" (found at least ' ')"
+    },
+    {
+      "url": "https://algeriacertify.com/plomberie-vip",
+      "code": 404,
+      "error": "Not Found"
+    }
+  ]
+}
